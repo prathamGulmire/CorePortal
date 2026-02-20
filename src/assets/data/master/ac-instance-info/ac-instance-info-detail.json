@@ -1,0 +1,167 @@
+{
+    "data": [
+          {
+            "LabelName": "Institute Name",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "size":"10",
+            "DefaultValues": null,
+            "DisplayExpr": "InstituteName",
+            "ValueExpr": "InstituteInfoID",
+            "DataValues": null,
+            "Validations":[
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Institute is required"
+                },
+                {
+                  "ValidationName":"maxLength",
+                  "ValidationPattern":false,
+                  "ValidationMessage":"maxLength is "
+                  }
+            ],
+            "disabled":true,
+            "GetApi":""
+          } 
+          ,
+          {
+            "LabelName": "Instance Name",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"4",
+            "DefaultValues": null,
+            "DisplayExpr": "InstanceDescription",
+            "ValueExpr": "InstanceDescription",
+            "DataValues": null,
+            "maxLength":150,
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Instance Name is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Start Year",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "size":"2",
+            "DefaultValues": null,
+            "DisplayExpr": "startYear",
+            "ValueExpr": "startYear",
+            "DataValues": null,
+            "Validations":[
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Start Year is required"
+                }
+            ],
+            "GetApi":""
+          }    ,
+          {
+            "LabelName": "End Year",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "size":"2",
+            "DefaultValues": null,
+            "DisplayExpr": "endYear",
+            "ValueExpr": "endYear",
+            "DataValues": null,
+            "Validations":[
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"End Year is required"
+                }
+            ],
+            "GetApi":""
+          }  ,
+          {
+            "LabelName": "Start Date",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"2",
+            "DefaultValues": null,
+            "DisplayExpr": "startDateDesc",
+            "ValueExpr": "startDateDesc",
+            "DataValues": null,
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Start date is required"
+                }
+            ],
+            "disabled":true,
+            "GetApi":""
+          }    ,
+          {
+            "LabelName": "End Date",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"2",
+            "DefaultValues": null,
+            "DisplayExpr": "endDateDesc",
+            "ValueExpr": "endDateDesc",
+            "DataValues": null,
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"End date is required"
+                }
+            ],
+            "disabled":true,
+            "GetApi":""
+          }       ,
+          {
+            "LabelName": "Status",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "size":"3",
+            "DefaultValues": [
+              { "InstanceStatus": 1, "InstanceStatusName": "Open" },
+              { "InstanceStatus": 0, "InstanceStatusName":"Close" }
+             ],
+            "DisplayExpr": "InstanceStatusName",
+            "ValueExpr": "InstanceStatus",
+            "DataValues": null,
+            "Validations":[
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Status is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Is Active",
+            "LabelLocation":"top",
+            "DataType": "CheckBox",
+            "DefaultValues":"Yes:true",
+            "DisplayExpr": "isActive",
+            "ValueExpr": "isActive",
+            "DataValues": "Yes:true|No:false",
+            "size":4,
+            "Validations": [
+              {
+                  "ValidationName":"required",
+                  "ValidationPattern":false,
+                  "ValidationMessage":"Is Active is required"
+              }
+            ],
+            "GetApi":""
+          }          
+       ],
+          "ApiList":[{
+            "SaveApi":"ACInstanceInfo/PostInsertACInstanceInfo",
+            "UpdateApi":"ACInstanceInfo/PostACInstanceInfo",
+            "DeleteApi":"ACInstanceInfo/PostDeleteACInstanceInfo"
+         }
+        ]
+    }

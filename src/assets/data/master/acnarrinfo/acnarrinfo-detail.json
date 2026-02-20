@@ -1,0 +1,30 @@
+{
+    "data": [
+          
+          {
+            "LabelName": "Narration name",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"10",
+            "DefaultValues": null,
+            "DisplayExpr": "NarrationName",
+            "ValueExpr": "NarrationName",
+            "DataValues": null,
+            "maxLength":"200",
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Narration name is required"
+                }
+            ],
+            "GetApi":""
+          }
+       ],
+          "ApiList":[{
+            "SaveApi":"ACNarrationInfo/PostInsertACNarrationInfo",
+            "UpdateApi":"ACNarrationInfo/PostACNarrationInfo",
+            "DeleteApi":"ACNarrationInfo/PostDeleteACNarrationInfo"
+         }
+        ]
+    }

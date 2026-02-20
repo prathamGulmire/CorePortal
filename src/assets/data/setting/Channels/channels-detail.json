@@ -1,0 +1,38 @@
+{
+    "data":[
+           {
+               "LabelName": "Channel",
+                "LabelLocation":"top",
+                "DataType": "Textbox",
+                "DefaultValues": null,
+                "DisplayExpr": "channel",
+                "ValueExpr": "channel",
+                "DataValues": null,
+                "Validations": [
+                  {
+                  "ValidationName":"required",
+                  "ValidationPattern":false,
+                  "ValidationMessage":"Channel is required"
+                  }
+                ],
+                "GetApi":""
+            },
+            {
+                "LabelName": "Status",
+                "LabelLocation":"top",
+                "DataType": "CheckBox",
+                "DefaultValues": ["Y"],
+                "DisplayExpr": "IsActive",
+                "ValueExpr": "IsActive",
+                "DataValues": "Y:IsActive",
+                "Validations": null,
+                "GetApi":""
+               }
+    ],
+    "ApiList":[{
+        "SaveApi":"Channels/SaveChannels",
+       
+        "DeleteApi":""
+     }
+    ]
+}

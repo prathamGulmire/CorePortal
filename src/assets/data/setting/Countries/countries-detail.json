@@ -1,0 +1,55 @@
+{
+    "data":[
+       {
+        "LabelName": "Country",
+        "LabelLocation":"top",
+        "DataType": "Textbox",
+        "DefaultValues": null,
+        "DisplayExpr": "country",
+        "ValueExpr": "country",
+        "DataValues": null,
+        "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"country is required"
+                }
+        ],
+        "GetApi":"Countries/GetCountriesList"
+    },
+       {
+        "LabelName": "Currency",
+        "LabelLocation":"top",
+        "DataType": "Textbox",
+        "DefaultValues": null,
+        "DisplayExpr": "currency",
+        "ValueExpr": "currency",
+        "DataValues": null,
+        "Validations": [
+            {
+            "ValidationName":"required",
+            "ValidationPattern":false,
+            "ValidationMessage":"Currency is required"
+            }
+        ],
+        "GetApi":""
+    },
+    {
+      "LabelName": "Status",
+      "LabelLocation":"top",
+      "DataType": "CheckBox",
+      "DefaultValues": ["Y"],
+      "DisplayExpr": "isActive",
+      "ValueExpr": "isActive",
+      "DataValues": "Y:IsActive",
+      "Validations": null,
+      "GetApi":""
+     }
+  ],
+    "ApiList":[
+      {
+        "SaveApi":"Countries/SaveCountries",
+         "DeleteApi":""
+      }
+    ]
+}

@@ -1,0 +1,39 @@
+{
+    "data": [
+        
+          {
+          "dataField" : "Name",
+          "caption" : "Subject",
+          "width" :  "200",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+          "dataField" : "ShortName",
+          "caption" : "Short Name",
+          "width" :  "100",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+          "dataField" : "CourseName",
+          "caption" : "Examination",
+          "width" :  "100",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          }            
+        ],
+        "GetApi":["./assets/data/master/subjectmaster/subjectmaster-data.json"],
+        "keyExpr":"ID",
+        "summaryConfig" : {
+          "totalItems": [
+            {
+              "column": "branch",
+              "summaryType": "count"
+           }
+          ]
+       }
+    }

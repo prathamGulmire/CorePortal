@@ -1,0 +1,123 @@
+{
+  "data": [
+        {
+          "LabelName": "Budget Name",
+          "LabelLocation":"top",
+          "DataType": "Textbox",
+          "size":"10",
+          "DefaultValues": null,
+          "DisplayExpr": "BudgetName",
+          "ValueExpr": "BudgetName",
+          "DataValues": null,
+          "Validations": [
+              {
+              "ValidationName":"required",
+              "ValidationPattern":false,
+              "ValidationMessage":"Budget Name is required"
+              }
+          ],
+          "GetApi":""
+        },
+        {
+          "LabelName": "Budget Code",
+          "LabelLocation":"top",
+          "DataType": "Textbox",
+          "size":"3",
+          "DefaultValues": null,
+          "DisplayExpr": "BudgetCode",
+          "ValueExpr": "BudgetCode",
+          "DataValues": null,
+          "Validations": [
+              {
+              "ValidationName":"required",
+              "ValidationPattern":false,
+              "ValidationMessage":"Budget Code is required"
+              }
+          ],
+          "GetApi":""
+        },
+        {
+          "LabelName": "Type",
+          "LabelLocation":"top",
+          "DataType": "Dropdown",
+          "size":"6",
+          "DefaultValues": [
+              {"BalanceCode":"C","GroupType":"Cash"},
+              {"BalanceCode":"D","GroupType":"DD"}
+          ],
+          "DisplayExpr": "GroupType",
+          "ValueExpr": "BalanceCode",
+          "DataValues": null,
+          "Validations": [
+              {
+              "ValidationName":"required",
+              "ValidationPattern":false,
+              "ValidationMessage":"Type is required"
+              }
+          ],
+          "GetApi":""
+        },
+        {
+          "LabelName": "Opening Amt.",
+          "LabelLocation":"top",
+          "DataType": "NumberBox",
+          "size":"2",
+          "DefaultValues": null,
+          "DisplayExpr": "BalanceAmount",
+          "ValueExpr": "BalanceAmount",
+          "DataValues": null,
+          "maxLength":"10",
+          "format":"##0.##",
+          "Validations": [
+              {
+              "ValidationName":"required",
+              "ValidationPattern":false,
+              "ValidationMessage":"Opening Amount is required"
+              }
+          ],
+          "GetApi":""
+        },
+        {
+          "LabelName": "Scheme Name",
+          "LabelLocation":"top",
+          "DataType": "Dropdown",
+          "size":"8",
+          "DefaultValues": null,
+          "DisplayExpr": "Schemename",
+          "ValueExpr": "BudgetSchemeID",
+          "DataValues": null,
+          "Validations": [
+              {
+              "ValidationName":"required",
+              "ValidationPattern":false,
+              "ValidationMessage":"Scheme Name is required"
+              }
+          ],
+          "GetApi":""
+        },
+        {
+          "LabelName": "Sub Level Applicable",
+          "LabelLocation":"top",
+          "DataType": "CheckBox",
+          "DefaultValues":"Y:true",
+          "DisplayExpr": "NextLevelApplicable",
+          "ValueExpr": "NextLevelApplicable",
+          "DataValues": "Y:true|N:false",
+          "size":3,
+          "Validations": [
+            {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Is Sub Level Required"
+            }
+          ],
+          "GetApi":""
+        }  
+     ],
+        "ApiList":[{
+          "SaveApi":"ACBudgetInfo/PostInsertACBudgetInfoNew",
+          "UpdateApi":"ACBudgetInfo/PostACBudgetInfo",
+          "DeleteApi":"ACBudgetInfo/PostDeleteACBudgetInfo"
+       }
+      ]
+  }

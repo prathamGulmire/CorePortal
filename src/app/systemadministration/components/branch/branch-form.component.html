@@ -1,0 +1,35 @@
+
+ <div class="ibox ">
+    <div class="ibox-title myibox_title">
+        <h2 style="margin-top: 2px;">Branch Form</h2>
+        <form-button (Save)="onSubmit($event)" (Delete)="ShowDelConfrimation()"  
+        (Close)="close()"></form-button> 
+    </div>
+   
+  <div class="ibox-content myibox_content">
+     <form  (submit)="onSubmit($event)"  method="POST" enctype="multipart/form-data">
+                     <div class="row">
+                         <div class="col-md-{{field.size}}" *ngFor="let field of fields">
+                              <div [ngSwitch]="field.DataType">
+                                <app-autocomplete [field]=field [group]="BranchForm" *ngSwitchCase="'Autocomplete'"></app-autocomplete>
+                                <app-select [field]=field [group]="BranchForm" *ngSwitchCase="'Dropdown'" (event)="SelectionChange($event)"> </app-select>
+                                <app-multiselect [field]=field [group]="BranchForm" *ngSwitchCase="'MultiselectDropdown'" (event)="SelectionChange($event)"></app-multiselect>
+                                <app-input [field]="field" [group]="BranchForm" *ngSwitchCase="'Textbox'"></app-input>
+                                <app-date [field]="field" [group]="BranchForm" *ngSwitchCase="'Date'"></app-date>
+                                <app-checkbox [field]="field" [group]="BranchForm" *ngSwitchCase="'CheckBox'" ></app-checkbox>
+                                <app-fileupload [field]="field" [group]="BranchForm" *ngSwitchCase="'fileupload'" ></app-fileupload>
+                                <app-number [field]="field" [group]="BranchForm" *ngSwitchCase="'NumberBox'"></app-number>
+                                <app-address [field]="field" [group]="BranchForm" *ngSwitchCase="'Address'"></app-address>
+                              </div>
+                            </div>
+                         </div> 
+                     </form>
+    
+ <app-api-errorhandle *ngIf="apiErrShow" [errmsg]="apiErr"></app-api-errorhandle>
+<app-notification *ngIf="msg" [msg]="msg" (close)="onHandleNotification()"></app-notification>
+<app-delete-confirmation  *ngIf="deleteshow" (No)="NoClick()" (Yes)="YesClick()"></app-delete-confirmation>
+ 
+ 
+
+  
+       

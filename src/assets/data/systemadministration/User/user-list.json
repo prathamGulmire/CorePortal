@@ -1,0 +1,96 @@
+{
+    "data": [
+         {
+            "dataField" : "prefix",
+            "caption" : "Prefix",
+            "width" :  "100",
+            "dataType": "string",
+            "allowFixing":"false" 
+          },
+          {
+            "dataField" : "firstName",
+            "caption" : "First Name",
+            "width" :  "100",
+            "dataType": "string",
+            "allowFixing":"false" 
+          },
+          {
+            "dataField" : "lastName",
+            "caption" : "Last Name",
+            "width" :  "100",
+            "dataType": "string",
+            "allowFixing":"false" 
+          },
+          {
+            "dataField" : "password",
+            "caption" : "Password",
+            "width" :  "100",
+            "dataType": "string"
+          },
+          {
+            "dataField" : "gender",
+            "caption" : "Gender",
+            "width" :  "100",
+            "dataType": "string"
+          },
+          {
+            "dataField" : "status",
+            "caption" : "Is Active",
+            "width" :  "100",
+            "dataType": "bit",
+            "allowFixing":"false" ,
+            "fixedPosition":"left" 
+           },
+          {
+            "dataField" : "mobileNo",
+            "caption" : "Mobile No",
+            "width" :  "100",
+            "dataType": "number",
+            "allowFixing":"false" 
+          },
+          {
+            "dataField" : "primaryEmail",
+            "caption" : "Primary Email",
+            "width" :  "100",
+            "dataType": "string"
+          },
+          {
+            "dataField" : "designation",
+            "caption" : "Designation",
+            "width" :  "100",
+            "dataType": "string"
+          },
+          {
+            "dataField" : "department",
+            "caption" : "Department",
+            "width" :  "100",
+            "dataType": "string"
+          },
+          {
+            "dataField" : "userGroup",
+            "caption" : "User Group",
+            "width" :  "100",
+            "dataType": "string"
+          },
+          {
+            "dataField" : "status",
+            "caption" : "Is Admin",
+            "width" :  "100",
+            "dataType": "checkbox",
+            "allowFixing":"false" ,
+            "fixedPosition":"left" 
+           }
+        ],
+
+    "GetApi":["./assets/data/systemadministration/User/user-data.json"],
+    "keyExpr":"id",
+    "summaryConfig" : {
+      "totalItems": [
+        {
+          "column": "Company",
+          "summaryType": "count"
+       }
+      
+      ]
+   }
+  }

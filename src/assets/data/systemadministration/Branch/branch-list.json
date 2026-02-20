@@ -1,0 +1,94 @@
+{
+    "data": [
+        
+          {
+          "dataField" : "branch",
+          "caption" : "Branch",
+          "width" :  "200",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+          "dataField" : "shortName",
+          "caption" : "ShortName",
+          "width" :  "100",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+            "dataField" : "addressLine1",
+            "caption" : " Address1 ",
+            "width" :  "150",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left"
+          },
+          {
+            "dataField" : "addressLine2",
+            "caption" : "Address2 ",
+            "width" :  "100",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left"
+          },
+          {
+            "dataField" : "country",
+            "caption" : "Country ",
+            "width" :  "100",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left"
+          },
+          {
+            "dataField" : "state",
+            "caption" : "State ",
+            "width" :  "100",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left"
+          },
+          {
+          "dataField" : "city",
+          "caption" : "City ",
+          "width" :  "100",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+          "dataField" : "phone",
+          "caption" : "Phone No ",
+          "width" :  "100",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left"
+          },
+         {
+          "dataField"  : "gstNo",
+          "caption" : "GST",
+          "width" :  "150",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left"
+          },
+          {
+            "dataField" : "status",
+            "caption" : "Status",
+            "width" :  "100",
+            "dataType": "Checkbox",
+            "allowFixing":"false" 
+        }
+        ],
+        "GetApi":"Branches/GetBranchesList",
+        "keyExpr":"companyID",
+        "summaryConfig" : {
+          "totalItems": [
+            {
+              "column": "branch",
+              "summaryType": "count"
+           }
+          ]
+       }
+    }

@@ -1,0 +1,32 @@
+<div class="modal" id="myModal" [style.display]="showFilterWindow ? 'block' : 'none'">
+    <div class="modal-dialog">
+      <div class="modal-content filtercontentclass">
+          <div class="modal-header">
+            <h4 class="modal-title">{{modalTitle}}</h4>
+            <button type="button" class="close" data-dismiss="modal" (click)="hideModal()">&times;</button>
+          </div>
+          <div class="modal-body">
+            <form >
+              <div class="row">
+                <div class="col-md-6" *ngFor="let field of fields">
+                     <div [ngSwitch]="field.DataType">
+                       <app-autocomplete [field]=field  *ngSwitchCase="'Autocomplete'"></app-autocomplete>
+                       <app-select [field]=field  *ngSwitchCase="'Dropdown'" (event)="SelectionChange($event)"></app-select>
+                       <app-multiselect [field]=field *ngSwitchCase="'MultiselectDropdown'" (event)="SelectionChange($event)"></app-multiselect>
+                       <app-input [field]="field"  *ngSwitchCase="'Textbox'"></app-input>
+                       <app-date [field]="field" *ngSwitchCase="'Date'"></app-date>
+                       <app-checkbox [field]="field"  *ngSwitchCase="'CheckBox'"></app-checkbox>
+                     </div>
+                   </div>
+            </div>
+            </form>
+          </div>
+          <div class="modal-footer">
+            <button type="button"  class="btn btn-md btn-warning m-t-n-xs"><i class="fa fa-refresh" data-toggle="tooltip" data-placement="bottom" title="Reset Filter"></i></button>                  
+            <button type="button" class="btn btn-md btn-primary m-t-n-xs"><i class="fa fa-filter" data-toggle="tooltip" data-placement="bottom" title="Apply Filter"></i></button>                  
+        </div>
+         <!--  <dynamic-form  [fields]="FilterList" [Data]="[]" (Apply)="ApplyFilterclick($event)" [formShow]="false" (ResetFilterClick)="ResetFilterClick()">
+          </dynamic-form> -->
+      </div>
+    </div>
+    </div>

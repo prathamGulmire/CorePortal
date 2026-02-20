@@ -1,0 +1,14 @@
+{
+    "CaptionList": [
+        {
+            "Account": "Account",
+            "Login": "Login",
+            "TypetheAbovetext": "Type the Above text"
+        },
+        {
+            "Account": "खाते ",
+            "Login": "प्रवेश",
+            "TypetheAbovetext": "वरील मजकूर टाइप करा"
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "data":[
+        {
+            "companyId": 0,
+            "addressID": 0,
+            "addressOf": "string",
+            "addressType": "string",
+            "address": "string",
+            "profilePic": "string",
+            "cityID": 0,
+            "stateID": 0,
+            "countryID": 0,
+            "objectID": 0,
+            "isActive": "string",
+            "status": "string",
+            "city": "string",
+            "state": "string",
+            "country": "string"
+        }
+    ]
+}

@@ -1,0 +1,242 @@
+{
+    "data": [
+          {
+            "LabelName": "Company Name",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"6",
+            "DefaultValues": null,
+            "DisplayExpr": " company",
+            "ValueExpr": "company",
+            "DataValues": null,
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Companyname is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Short Name",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"4",
+            "DefaultValues": null,
+            "DisplayExpr": "shortName",
+            "ValueExpr": "shortName",
+            "DataValues": null,
+            "Validations":[
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Shortname is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Perment Address",
+            "LabelLocation":"top",
+            "size":"12",
+            "DataType": "Address",
+            "DefaultValues": null,
+            "DisplayExpr": "addressLine1",
+            "ValueExpr": "addressLine1",
+            "DataValues": null,
+            "Validations":[
+                  {
+                  "ValidationName":"required",
+                  "ValidationPattern":false,
+                  "ValidationMessage":"Address is required"
+                  }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": " Address",
+            "LabelLocation":"top",
+            "size":"12",
+            "DataType": "Address",
+            "DefaultValues": null,
+            "DisplayExpr": "addressLine2",
+            "ValueExpr": "addressLine2",
+            "DataValues": null,
+            "Validations":null,
+            "GetApi":""
+          },
+         
+          {
+            "LabelName": "Phone No",
+            "size":"6",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "DefaultValues": null,
+            "DisplayExpr": "phone",
+            "ValueExpr": "phone",
+            "DataValues": null,
+              "Validations": [
+                {
+                    "ValidationType": "Required",
+                    "ValidationPattern": null,
+                    "ValidationMessage": "Enter 10 digit MobileNo"
+                },
+                {
+                    "ValidationType": "Decimal",
+                    "ValidationPattern": true,
+                    "ValidationMessage": "Accept only Mobile No"
+                }],
+            "GetApi":""
+          },
+          {
+            "LabelName": "GST NO",
+            "size":"6",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "DefaultValues": null,
+            "DisplayExpr": "gstNo",
+            "ValueExpr": "gstNo",
+            "DataValues": null,
+            "Validations": [
+                {
+                    "ValidationType": "Required",
+                    "ValidationPattern": null,
+                    "ValidationMessage": "Enter Valid GST NO"
+                },
+              
+                {
+                  "ValidationType": "GSTNo",
+                  "ValidationPattern":  true,
+                  "ValidationMessage": "Accept only GSTNo"
+              }],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Email",
+            "size":"6",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "DefaultValues": null,
+            "DisplayExpr": "email",
+            "ValueExpr": "email",
+            "DataValues": null,
+            "Validations": [
+                  {
+                      "ValidationType": "Required",
+                      "ValidationPattern": null,
+                      "ValidationMessage": "Email is Required"
+                  },
+                  {
+                    "ValidationType": "Email",
+                    "ValidationPattern": true,
+                    "ValidationMessage": "Accept Only Email"
+                  }
+               ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "URL",
+            "size":"6",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "DefaultValues": null,
+            "DisplayExpr": "url",
+            "ValueExpr": "url",
+            "DataValues": null,
+            "Validations": [
+                {
+                    "ValidationType": "Required",
+                    "ValidationPattern": null,
+                    "ValidationMessage": "URL is required"
+                },
+              
+                {
+                  "ValidationType": "url",
+                  "ValidationPattern":  true,
+                  "ValidationMessage": "Accept only url"
+              }],
+            "GetApi":""
+          },
+           {
+            "LabelName": "License Validity",
+            "size":"4",
+            "LabelLocation":"top",
+            "DataType": "Date",
+            "DefaultValues": null,
+            "DisplayExpr": "licenseValidUpto",
+            "ValueExpr": "licenseValidUpto",
+            "DataValues": null,
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"License Validity is required"
+                }
+              ],
+            "GetApi":""
+          } ,
+          {
+            "LabelName": "FinacialYear",
+            "size":"4",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "DefaultValues": [
+                  {
+                    "financialYearFlag":"1",
+                    "financialYearFlag1":"Apr-mar"
+                  },
+                  {
+                    "financialYearFlag":"2",
+                    "financialYearFlag1":"Jan-Dec"
+                  }
+                ],
+            "DisplayExpr": "financialYearFlag1",
+            "ValueExpr": "financialYearFlag",
+            "DataValues": null,
+            "Validations": [
+                  {
+                  "ValidationName":"required",
+                  "ValidationPattern":false,
+                  "ValidationMessage":"FinacialYear is required"
+                  }
+                ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "User Limit",
+            "size":"2",
+            "LabelLocation":"top",
+            "DataType": "NumberBox",
+            "DefaultValues": null,
+            "DisplayExpr": "activeUserLimit",
+            "ValueExpr": "activeUserLimit",
+            "DataValues": null,
+            "Validations": [
+                  {
+                  "ValidationName":"required",
+                  "ValidationPattern":false,
+                  "ValidationMessage":"User Limit is required"
+                  }
+                ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "IsActive",
+            "LabelLocation":"top",
+            "DataType": "CheckBox",
+            "DefaultValues": ["Y"],
+            "DisplayExpr": "IsActive",
+            "ValueExpr": "IsActive",
+            "DataValues": "Y:IsActive",
+            "size":2,
+            "Validations": null,
+            "GetApi":""
+           }
+       ],
+          "ApiList":[{
+            "SaveApi":"Companies/SaveCompanies",
+            "DeleteApi":""
+         }
+        ]
+    }

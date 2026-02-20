@@ -1,0 +1,33 @@
+{
+    "data": [
+        
+          {
+          "dataField" : "GroupName",
+          "caption" : "Group Name",
+          "width" :  "200",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+            "dataField" : "GroupFlag",
+            "caption" : "Group Type",
+            "width" :  "100",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left" 
+           }
+        ],
+        "GetApi":["ACGroupInfo/GetACGroupInfoListOnlyMain"],
+        "ViewApi":"ACGroupInfo/GetACGroupInfoListByID",
+        "keyExpr":"GroupInfoID",
+        "summaryConfig" : {
+            "totalItems": [
+             {
+                "column": "branch",
+                "summaryType": "count"
+             }
+            ]
+         }
+    }
+    

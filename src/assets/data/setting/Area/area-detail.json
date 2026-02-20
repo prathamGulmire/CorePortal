@@ -1,0 +1,60 @@
+{
+    "data":[
+        {
+            "LabelName": "Area",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "DefaultValues": null,
+            "DisplayExpr": "area",
+            "ValueExpr": "area",
+            "DataValues": null,
+            "Validations": [
+                    {
+                    "ValidationName":"required",
+                    "ValidationPattern":false,
+                    "ValidationMessage":"Area is required"
+                    }
+            ],
+            "GetApi":""
+        },
+       
+            {
+                "LabelName": "Branch",
+                "LabelLocation":"top",
+                "DataType": "Dropdown",
+                "DefaultValues":[
+                    {
+                        "branchID":1,
+                        "branch":"ABC"
+                   }
+            ],
+                "DisplayExpr": "branch",
+                "ValueExpr": "branchID",
+                "DataValues": null,
+                "Validations": [
+                        {
+                        "ValidationName":"required",
+                        "ValidationPattern":false,
+                        "ValidationMessage":"Branch is required"
+                        }
+                ],
+                "GetApi":""
+            },
+            {
+                "LabelName": "Status",
+                "LabelLocation":"top",
+                "DataType": "CheckBox",
+                "DefaultValues": ["Y"],
+                "DisplayExpr": "IsActive",
+                "ValueExpr": "IsActive",
+                "DataValues": "Y:IsActive",
+                "Validations": null,
+                "GetApi":""
+               }
+    ],
+    "ApiList":[{
+        "SaveApi":"",
+        "DeleteApi":""
+     }
+    ]
+}

@@ -1,0 +1,49 @@
+{
+  "data": [
+      
+        {
+        "dataField" : "TransactionVoucherNo",
+        "caption" : "Voucher No.",
+        "width" :  "100",
+        "dataType": "string",
+        "fixed":"true",
+        "fixedPosition":"left" 
+        },
+        {
+          "dataField" : "TransactionDateDesc",
+          "caption" : "Voucher Date",
+          "width" :  "100",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+        },  
+        {
+          "dataField" : "TransactionCrAmount",
+          "caption" : "Amount",
+          "width" :  "100",
+          "dataType": "number",
+          "fixed":"true",
+          "fixedPosition":"right" 
+        }, 
+        {
+          "dataField" : "TransactionDescription",
+          "caption" : "Narration",
+          "width" :  "300",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+        }
+      ],
+      "GetApi":["ACTranPurc/GetACTranJVListByDate"],
+      "ViewApi":"ACTransactionBank/GetJVListByID",
+      "keyExpr":"TransactionJVID",
+      "summaryConfig" : {
+          "totalItems": [
+           {
+              "column": "branch",
+              "summaryType": "count"
+           }
+          ]
+       }
+  }
+  

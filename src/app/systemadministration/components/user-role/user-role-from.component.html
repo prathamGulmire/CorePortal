@@ -1,0 +1,38 @@
+
+<div class="ibox ">
+    <div class="ibox-title myibox_title">
+        <h2 style="margin-top: 2px;">User Role</h2>
+        <form-button (Save)="onSubmit($event)" (Delete)="DeleteRecord()"
+        (Close)="close()" ></form-button> 
+    </div>
+  
+   <div class="ibox-content myibox_content">
+            <form    (submit)="onSubmit($event)"  method="POST" enctype="multipart/form-data">
+             
+              <div class="row">
+                         <div class="col-md-6" *ngFor="let field of fields">
+                              <div [ngSwitch]="field.DataType">
+                                <app-autocomplete [field]=field [group]="UserRoleForm" *ngSwitchCase="'Autocomplete'"></app-autocomplete>
+                                <app-select [field]=field [group]="UserRoleForm" *ngSwitchCase="'Dropdown'"></app-select>
+                                <app-multiselect [field]=field [group]="UserRoleForm" *ngSwitchCase="'MultiselectDropdown'" ></app-multiselect>
+                                <app-input [field]="field" [group]="UserRoleForm" *ngSwitchCase="'Textbox'"></app-input>
+                                <app-date [field]="field" [group]="UserRoleForm" *ngSwitchCase="'Date'"></app-date>
+                               
+                              </div>
+                            </div>
+                          
+                            <!-- <div class="col-md-12">
+                              <app-table [MainTableColumnList]="MainTableColumnList" 
+                              [MainTableData]="MainTableData" [IsEdit]=true></app-table>
+                            </div>  -->
+                     </div>
+            </form>
+   </div>
+</div>
+ 
+ 
+ 
+ 
+
+  
+       

@@ -1,0 +1,58 @@
+{
+    "data": [
+        
+          {
+          "dataField" : "InstanceDescription",
+          "caption" : "Instance",
+          "width" :  "150",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+          "dataField" : "startYear",
+          "caption" : "Start Year",
+          "width" :  "60",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          } ,
+          {
+          "dataField" : "endYear",
+          "caption" : "End Year",
+          "width" :  "60",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          }    
+          ,
+          {
+            "dataField" : "InstanceStatusDesc",
+            "caption" : "Status",
+            "width" :  "40",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left" 
+          } ,
+          {
+            "dataField" : "InstanceActiveDesc",
+            "caption" : "Status",
+            "width" :  "40",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left" 
+          } 
+        ],
+        "GetApi":["ACInstanceInfo/GetACInstanceInfoList"],
+        "ViewApi":"ACInstanceInfo/GetACInstanceInfoListByID",
+        "keyExpr":"InstanceInfoID",
+        "summaryConfig" : {
+            "totalItems": [
+             {
+                "column": "branch",
+                "summaryType": "count"
+             }
+            ]
+         }
+    }
+    

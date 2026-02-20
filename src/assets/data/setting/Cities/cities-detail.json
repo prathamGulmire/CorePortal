@@ -1,0 +1,72 @@
+{
+    "data":[
+         {
+            "LabelName": "Country",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "DefaultValues":null,
+            "DisplayExpr": "country",
+            "ValueExpr": "countryID",
+            "DataValues": null,
+            "Validations": [
+                {
+                  "ValidationName":"required",
+                   "ValidationPattern":false,
+                   "ValidationMessage":"country is required"
+              }
+            ],
+            "GetApi":"Countries/GetCountriesList"
+         },
+         {
+            "LabelName": "State",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "DefaultValues": null,
+            "DisplayExpr": "state",
+            "ValueExpr": "stateID",
+            "DataValues": null,
+            "Validations": [
+              {
+              "ValidationName":"required",
+              "ValidationPattern":false,
+              "ValidationMessage":"State is required"
+              }
+            ],
+            "GetApi":"States/GetStatesList"
+         },
+         {
+                "LabelName": "City",
+                "LabelLocation":"top",
+                "DataType": "Textbox",
+                "DefaultValues":null,
+                "DisplayExpr": "city",
+                "ValueExpr": "city",
+                "DataValues": null,
+                "Validations": [
+                  {
+                  "ValidationName":"required",
+                  "ValidationPattern":false,
+                  "ValidationMessage":"City is required"
+                  }
+                ],
+                "GetApi":""
+         },
+            
+            {
+                "LabelName": "Status",
+                "LabelLocation":"top",
+                "DataType": "CheckBox",
+                "DefaultValues": ["Y"],
+                "DisplayExpr": "IsActive",
+                "ValueExpr": "IsActive",
+                "DataValues": "Y:IsActive",
+                "Validations": null,
+                "GetApi":""
+               }
+    ],
+        "ApiList":[{
+            "SaveApi":"Cities/SaveCities",
+            "DeleteApi":""
+        }
+        ]
+}

@@ -1,0 +1,31 @@
+{
+    "data": [
+        
+          {
+          "dataField" : "Name",
+          "caption" : "Examination",
+          "width" :  "200",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+          "dataField" : "ShortName",
+          "caption" : "Short Name",
+          "width" :  "100",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          }           
+        ],
+        "GetApi":["./assets/data/master/coursemaster/coursemaster-data.json"],
+        "keyExpr":"ID",
+        "summaryConfig" : {
+          "totalItems": [
+            {
+              "column": "branch",
+              "summaryType": "count"
+           }
+          ]
+       }
+    }

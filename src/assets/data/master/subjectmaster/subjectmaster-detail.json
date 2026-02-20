@@ -1,0 +1,63 @@
+{
+    "data": [
+      {
+        "LabelName": "Examination",
+        "LabelLocation":"top",
+        "DataType": "Dropdown",
+        "DefaultValues": [
+          { "CourseId": "1", "CourseName": "Civil Services (Main) Examination 2020" }
+         ],
+        "DisplayExpr": "CourseName",
+        "ValueExpr": "CourseId",
+        "DataValues": "",
+        "size":4,
+        "Validations": [{
+          "ValidationName":"required",
+          "ValidationPattern":false,
+          "ValidationMessage":"Examination is required"
+        }],
+        "GetApi":""
+       },
+          {
+            "LabelName": "Subject",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"4",
+            "DefaultValues": null,
+            "DisplayExpr": " Name",
+            "ValueExpr": "Name",
+            "DataValues": null,
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Subject is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Short Name",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"4",
+            "DefaultValues": null,
+            "DisplayExpr": "ShortName",
+            "ValueExpr": "ShortName",
+            "DataValues": null,
+            "Validations":[
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Shortname is required"
+                }
+            ],
+            "GetApi":""
+          }            
+       ],
+          "ApiList":[{
+            "SaveApi":"Subjects/SaveSubjects",
+            "DeleteApi":""
+         }
+        ]
+    }

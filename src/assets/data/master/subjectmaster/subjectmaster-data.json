@@ -1,0 +1,11 @@
+{
+    "data":[
+        {
+            "ID":1,
+            "Name":"General Studies Paper I",
+            "ShortName":"GENST1", 
+            "CourseId":"1",      
+            "CourseName":"Civil Services (Main) Examination 2020"       
+        }
+    ]
+}

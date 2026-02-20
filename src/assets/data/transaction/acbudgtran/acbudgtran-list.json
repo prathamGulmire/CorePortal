@@ -1,0 +1,48 @@
+{
+    "data": [
+          {
+          "dataField" : "BudgetName",
+          "caption" : "Budget Name",
+          "width" :  "150",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+            "dataField" : "BudgetCode",
+            "caption" : "Budget Code",
+            "width" :  "80",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left" 
+           },
+           {
+             "dataField" : "BalanceAmount",
+             "caption" : "Opening Amount",
+             "width" :  "80",
+             "dataType": "number",
+             "fixed":"true",
+             "fixedPosition":"right" 
+            },
+            {
+              "dataField" : "BalanceCodeDesc",
+              "caption" : "Type",
+              "width" :  "80",
+              "dataType": "string",
+              "fixed":"true",
+              "fixedPosition":"left" 
+             }
+        ],
+        "GetApi":["ACBudgetInfo/GetACBudgetInfoList"],
+        "ViewApi":"ACBudgetTransaction/GetACBudgetTransactionListByBudgetInfoID",
+        "keyExpr":"BudgetInfoID",
+        "summaryConfig" : {
+            "totalItems": [
+             {
+                "column": "branch",
+                "summaryType": "count"
+             }
+            ]
+         }
+    }
+    

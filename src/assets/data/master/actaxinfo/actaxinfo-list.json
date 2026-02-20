@@ -1,0 +1,33 @@
+{
+    "data": [
+        
+          {
+          "dataField" : "TaxName",
+          "caption" : "Tax name",
+          "width" :  "300",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+            "dataField" : "TaxRate",
+            "caption" : "Tax Rate",
+            "width" :  "80",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left" 
+            }
+        ],
+        "GetApi":["ACTaxInfo/GetACTaxInfoList"],
+        "ViewApi":"ACTaxInfo/GetACTaxInfoListByID",
+        "keyExpr":"TaxInfoD",
+        "summaryConfig" : {
+            "totalItems": [
+             {
+                "column": "branch",
+                "summaryType": "count"
+             }
+            ]
+         }
+    }
+    

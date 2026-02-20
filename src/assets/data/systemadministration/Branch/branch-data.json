@@ -1,0 +1,24 @@
+{
+    "data":[
+        {
+            "companyID":1,
+            "company":"string",
+            "branchID":1,
+            "branch":"ABC",
+            "shortName":"PQR",
+            "addressLine1":"Kolhapur",
+            "addressLine2":"Kop",
+            "cityID":1,
+            "city":"Kolhapur",
+            "stateID":1,
+            "state":"Maharashrta",
+            "countryID":1,
+            "country":"India",
+            "phone":"658955532",
+            "email":"a@gmail.com",
+            "gstNo":"2YEEUPK400N9",
+            "status":"isActive",
+            "IsActive":"Y"
+        }
+    ]
+}

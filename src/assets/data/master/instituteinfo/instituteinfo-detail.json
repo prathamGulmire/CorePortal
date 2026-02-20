@@ -1,0 +1,83 @@
+{
+    "data": [
+          
+          {
+            "LabelName": "Institute Name",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"10",
+            "DefaultValues": null,
+            "DisplayExpr": "InstituteName",
+            "ValueExpr": "InstituteName",
+            "DataValues": null,
+            "maxLength":"150",
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Institute Name is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "City",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"2",
+            "DefaultValues": null,
+            "DisplayExpr": "City",
+            "ValueExpr": "City",
+            "DataValues": null,
+            "maxLength":"50",
+            "Validations": [
+                {
+                    "ValidationName":"required",
+                    "ValidationPattern":false,
+                    "ValidationMessage":"City is required"
+                    }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "PAN NO.",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"2",
+            "DefaultValues": null,
+            "DisplayExpr": "PANNo",
+            "ValueExpr": "PANNo",
+            "DataValues": null,
+            "maxLength":"10",
+            "Validations": [
+                {
+                    "ValidationName":"required",
+                    "ValidationPattern":false,
+                    "ValidationMessage":"PAN No. is required"
+                    }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "GST NO.",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"2",
+            "DefaultValues": null,
+            "DisplayExpr": "GSTNO",
+            "ValueExpr": "GSTNO",
+            "DataValues": null,
+            "maxLength":"15",
+            "Validations": [
+                
+            ],
+            "GetApi":""
+          }
+       ],
+          "ApiList":[{
+            "SaveApi":"ACInstituteInfo/PostInsertACInstituteInfo",
+            "UpdateApi":"ACInstituteInfo/PostACInstituteInfo",
+            "DeleteApi":"ACInstituteInfo/PostDeleteACInstituteInfo"
+         }
+        ]
+    }

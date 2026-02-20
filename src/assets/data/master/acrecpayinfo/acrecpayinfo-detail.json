@@ -1,0 +1,69 @@
+  {
+    "data": [
+          {
+            "LabelName": "Receipt Pay Name",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"5",
+            "DefaultValues": null,
+            "DisplayExpr": "ReceiptPaymentName",
+            "ValueExpr": "ReceiptPaymentName",
+            "DataValues": null,
+            "Disable":false,
+            "maxLength":"150",
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Receipt Pay name is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Type",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "size":"3",
+            "DefaultValues": [
+                {"ReceiptPaymentInfoFlag":"R","GroupType":"Receipts"},
+                {"ReceiptPaymentInfoFlag":"P","GroupType":"Payments"}
+            ],
+            "DisplayExpr": "GroupType",
+            "ValueExpr": "ReceiptPaymentInfoFlag",
+            "DataValues": null,
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Type is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Sub Level Applicable",
+            "LabelLocation":"top",
+            "DataType": "CheckBox",
+            "DefaultValues":"Y:true",
+            "DisplayExpr": "NextLevelApplicable",
+            "ValueExpr": "NextLevelApplicable",
+            "DataValues": "Y:true|N:false",
+            "size":3,
+            "Validations": [
+              {
+                  "ValidationName":"required",
+                  "ValidationPattern":false,
+                  "ValidationMessage":"Is Sub Level Required"
+              }
+            ],
+            "GetApi":""
+          }  
+       ],
+          "ApiList":[{
+            "SaveApi":"ACReceiptPaymentInfo/PostInsertACReceiptPaymentInfoNew",
+            "UpdateApi":"ACReceiptPaymentInfo/PostACReceiptPaymentInfo",
+            "DeleteApi":"ACReceiptPaymentInfo/PostDeleteACReceiptPaymentInfo"
+         }
+        ]
+    }

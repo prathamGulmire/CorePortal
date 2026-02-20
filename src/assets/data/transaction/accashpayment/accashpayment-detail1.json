@@ -1,0 +1,74 @@
+{
+    "data": [
+          {
+            "LabelName": "Account Head",
+            "LabelLocation": "top",
+            "DataType": "Dropdown",
+            "DefaultValues": null,
+            "DisplayExpr": "HeadName",
+            "ValueExpr": "HeadInfoID",
+            "size":8,
+            "DataValues": null,
+            "Validations": [
+              {
+              "ValidationName":"required",
+              "ValidationPattern":false,
+              "ValidationMessage":"Account Head is required"
+              }
+          ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Budget Balance",
+            "LabelLocation": "top",
+            "size":"2",
+            "DataType": "NumberBox",
+            "DefaultValues": null,
+            "DisplayExpr": "BudgAmt",
+            "ValueExpr": "BudgAmt",
+            "DataValues": null,
+            "Validations": [],
+            "GetApi":"",
+            "Format": "#.00",
+            "disabled":true
+          },
+          {
+            "LabelName": "Cr. Amount",
+            "LabelLocation": "top",
+            "size":"2",
+            "DataType": "NumberBox",
+            "DefaultValues": null,
+            "DisplayExpr": "TransactionCrAmount",
+            "ValueExpr": "TransactionCrAmount",
+            "Format": "#.00",
+            "DataValues": null,
+            "Validations": [
+              {
+              "ValidationName":"required",
+              "ValidationPattern":false,
+              "ValidationMessage":"Cr. Amount is required"
+              }],
+            "GetApi":"",
+            "maxLength":10
+          },
+          {
+            "LabelName":"Description",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "DefaultValues": null,
+            "DisplayExpr": "TransactionDescription",
+            "ValueExpr": "TransactionDescription",
+            "DataValues": null,
+            "size":8,
+            "Validations": [],
+            "GetApi":""
+          }
+       ],
+        "ApiList":[{
+            "SaveApi":"",
+            "UpdateApi":"",
+            "DeleteApi":""
+         }
+        ]
+        
+  }

@@ -1,0 +1,38 @@
+{
+    "data":[
+      
+            {
+                "LabelName": "Reasons",
+                "LabelLocation":"top",
+                "DataType": "Textbox",
+                "DefaultValues": null,
+                "DisplayExpr": "reasonsname",
+                "ValueExpr": "reasonsname",
+                "DataValues": null,
+                "Validations": [
+                  {
+                  "ValidationName":"required",
+                  "ValidationPattern":false,
+                  "ValidationMessage":"ActivityType is required"
+                  }
+                ],
+                "GetApi":""
+            },
+            {
+                "LabelName": "Status",
+                "LabelLocation":"top",
+                "DataType": "CheckBox",
+                "DefaultValues": ["Y"],
+                "DisplayExpr": "IsActive",
+                "ValueExpr": "IsActive",
+                "DataValues": "Y:IsActive",
+                "Validations": null,
+                "GetApi":""
+               }
+    ],
+    "ApiList":[{
+        "SaveApi":"Reasons/SaveReasons",
+        "DeleteApi":""
+     }
+    ]
+}

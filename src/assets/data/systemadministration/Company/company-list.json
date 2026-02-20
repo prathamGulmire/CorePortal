@@ -1,0 +1,118 @@
+{
+    "data": [
+          {
+          "dataField" : "company",
+          "caption" : "Company",
+          "width" :  "100",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+          "dataField" : "shortName",
+          "caption" : "ShortName",
+          "width" :  "100",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+          "dataField" : "userName",
+          "caption" : "UserName",
+          "width" :  "150",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+            "dataField" : "country",
+            "caption" : "Country ",
+            "width" :  "80",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left"
+          },
+          {
+            "dataField" : "state",
+            "caption" : "State ",
+            "width" :  "100",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left"
+          },
+          {
+          "dataField" : "city",
+          "caption" : "City ",
+          "width" :  "80",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+          "dataField" : "phone",
+          "caption" : "Phone No ",
+          "width" :  "80",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left"
+          },
+          {
+          "dataField" : "email",
+          "caption" : "Email ",
+          "width" :  "100",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left"
+          },
+          {
+          "dataField"  : "url",
+          "caption" : "URL",
+          "width" :  "100",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left"
+          },
+          {
+          "dataField"  : "gstNo",
+          "caption" : "GST",
+          "width" :  "80",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left"
+          },
+          {
+          "dataField"  : "financialYearFlag",
+          "caption" : "FinacialYear",
+          "width" :  "100",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left"
+          },
+          {
+          "dataField" : "activeUserLimit",
+          "caption" : "User Limit ",
+          "width" :  "80",
+          "dataType": "number",
+          "fixed":"true",
+          "fixedPosition":"left"
+          },
+          {
+          "dataField" : "licenseValidUpto",
+          "caption" : " Validity ",
+          "width" :  "80",
+          "dataType": "date",
+          "fixed":"true",
+          "fixedPosition":"left"
+          }
+        ],
+        "GetApi":"Companies/GetCompaniesList?CompanyID=0",
+        "keyExpr":"companyID",
+        "summaryConfig" : {
+          "totalItems": [
+            {
+              "column": "Company",
+              "summaryType": "count"
+           }
+          ]
+       }
+    }

@@ -1,0 +1,72 @@
+{
+    "data":[
+            {
+                "LabelName": "Unit",
+                "LabelLocation":"top",
+                "DataType": "Textbox",
+                "DefaultValues": null,
+                "DisplayExpr": "unit",
+                "ValueExpr": "unit",
+                "DataValues": null,
+                "Validations": [
+                  {
+                  "ValidationName":"required",
+                  "ValidationPattern":false,
+                  "ValidationMessage":"Unit is required"
+                  }
+                ],
+                "GetApi":""
+            },
+            {
+            
+                "LabelName": "UnitCode",
+                "LabelLocation":"top",
+                "DataType": "Textbox",
+                "DefaultValues": null,
+                "DisplayExpr": "unitCode",
+                "ValueExpr": "unitCode",
+                "DataValues": null,
+                "Validations": [
+                  {
+                  "ValidationName":"required",
+                  "ValidationPattern":false,
+                  "ValidationMessage":"UnitCode is required"
+                  }
+                ],
+                "GetApi":""
+            },
+            {
+              "LabelName": "Country",
+              "LabelLocation":"top",
+              "DataType": "Dropdown",
+              "DefaultValues":null,
+              "DisplayExpr": "country",
+              "ValueExpr": "countryID",
+              "DataValues": null,
+              "Validations": [
+                      {
+                      "ValidationName":"required",
+                      "ValidationPattern":false,
+                      "ValidationMessage":"country is required"
+                      }
+              ],
+              "GetApi":"Countries/GetCountriesList"
+          },
+            {
+                "LabelName": "Status",
+                "LabelLocation":"top",
+                "DataType": "CheckBox",
+                "DefaultValues": ["Y"],
+                "DisplayExpr": "IsActive",
+                "ValueExpr": "IsActive",
+                "DataValues": "Y:IsActive",
+                "Validations": null,
+                "GetApi":""
+               }
+    ],
+    "ApiList":[{
+        "SaveApi":"Units/SaveUnits",
+        "DeleteApi":""
+     }
+    ]
+}

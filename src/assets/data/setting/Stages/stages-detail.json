@@ -1,0 +1,38 @@
+{
+    "data":[
+        {
+                "LabelName": "Stage",
+                "LabelLocation":"top",
+                "DataType": "Textbox",
+                "DefaultValues": null,
+                "DisplayExpr": "stage",
+                "ValueExpr": "stage",
+                "DataValues": null,
+                "Validations": [
+                  {
+                  "ValidationName":"required",
+                  "ValidationPattern":false,
+                  "ValidationMessage":"Stage is required"
+                  }
+                ],
+                "GetApi":""
+            },
+            {
+                "LabelName": "Status",
+                "LabelLocation":"top",
+                "DataType": "CheckBox",
+                "DefaultValues": ["Y"],
+                "DisplayExpr": "IsActive",
+                "ValueExpr": "IsActive",
+                "DataValues": "Y:IsActive",
+                "Validations": null,
+                "GetApi":""
+               }
+    ],
+    "ApiList":[{
+        "SaveApi":"Stages/SaveStages",
+        
+        "DeleteApi":""
+     }
+    ]
+}

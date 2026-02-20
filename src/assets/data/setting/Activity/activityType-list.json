@@ -1,0 +1,37 @@
+{
+    "data": [
+       
+        {
+          "dataField" : "activityType",
+          "caption" : "ActivityType",
+          "width" :  "500",
+          "dataType": "string",
+          "fixedPosition":"left" 
+          },
+          {
+            "dataField" : "userName",
+            "caption" : "UserName",
+            "width" :  "500",
+            "dataType": "bit",
+            "allowFixing":"false" 
+          },
+          {
+            "dataField" : "status",
+            "caption" : "Status",
+            "width" :  "200",
+            "dataType": "bit",
+            "allowFixing":"false" 
+          }
+    ],
+    "GetApi":"ActivityTypes/GetActivityTypeList",
+    "keyExpr":"companyID",
+    "summaryConfig" : {
+        "totalItems": [
+          {
+            "column": "ActivityTypeID",
+            "summaryType": "count"
+         }
+        ]
+     }
+   
+  }

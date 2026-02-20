@@ -1,0 +1,174 @@
+{
+    "data": [
+          
+          {
+            "LabelName": "Head Name",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "size":"8",
+            "DefaultValues": null,
+            "DisplayExpr": "HeadName",
+            "ValueExpr": "HeadInfoID",
+            "DataValues": null,
+            "maxLength":"150",
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Head name is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Institute Address 1",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"6",
+            "DefaultValues": null,
+            "DisplayExpr": "InstItuteAddress1",
+            "ValueExpr": "InstItuteAddress1",
+            "DataValues": null,
+            "maxLength":"100",
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Institute Address 1 is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Institute Address 2",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"6",
+            "DefaultValues": null,
+            "DisplayExpr": "InstItuteAddress2",
+            "ValueExpr": "InstItuteAddress2",
+            "DataValues": null,
+            "maxLength":"100",
+            "Validations": [
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Institute Address 3",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"6",
+            "DefaultValues": null,
+            "DisplayExpr": "InstItuteAddress3",
+            "ValueExpr": "InstItuteAddress3",
+            "DataValues": null,
+            "maxLength":"100",
+            "Validations": [
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "City",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"6",
+            "DefaultValues": null,
+            "DisplayExpr": "City",
+            "ValueExpr": "City",
+            "DataValues": null,
+            "maxLength":"50",
+            "Validations": [
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "PAN No.",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"2",
+            "DefaultValues": null,
+            "DisplayExpr": "PANNo",
+            "ValueExpr": "PANNo",
+            "DataValues": null,
+            "maxLength":"10",
+            "Validations": [
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "GST No.",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"2",
+            "DefaultValues": null,
+            "DisplayExpr": "GSTNO",
+            "ValueExpr": "GSTNO",
+            "DataValues": null,
+            "maxLength":"15",
+            "Validations": [
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Bank Name",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"8",
+            "DefaultValues": null,
+            "DisplayExpr": "BankName",
+            "ValueExpr": "BankName",
+            "DataValues": null,
+            "maxLength":"100",
+            "Validations": [
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Branch Name",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"4",
+            "DefaultValues": null,
+            "DisplayExpr": "Branch",
+            "ValueExpr": "Branch",
+            "DataValues": null,
+            "maxLength":"20",
+            "Validations": [
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Account No.",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"2",
+            "DefaultValues": null,
+            "DisplayExpr": "BankACNO",
+            "ValueExpr": "BankACNO",
+            "DataValues": null,
+            "maxLength":"20",
+            "Validations": [
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "IFSC No.",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"2",
+            "DefaultValues": null,
+            "DisplayExpr": "BankIFSC",
+            "ValueExpr": "BankIFSC",
+            "DataValues": null,
+            "Validations": [
+            ],
+            "GetApi":""
+          }
+       ],
+          "ApiList":[{
+            "SaveApi":"ACPartyInfo/PostInsertACPartyInfo",
+            "UpdateApi":"ACPartyInfo/PostACPartyInfo",
+            "DeleteApi":"ACPartyInfo/PostDeleteACPartyInfo"
+         }
+        ]
+    }

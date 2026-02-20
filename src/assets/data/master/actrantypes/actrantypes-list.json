@@ -1,0 +1,33 @@
+{
+    "data": [
+        
+          {
+          "dataField" : "TransactionType",
+          "caption" : "Transcation Type",
+          "width" :  "300",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+          "dataField" : "TransactionTypeCode",
+          "caption" : "Transcation Type Code",
+          "width" :  "100",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          }
+        ],
+        "GetApi":["ACTransactionTypes/GetACTransactionTypesList"],
+        "ViewApi":"ACTransactionTypes/GetACTransactionTypesListByID",
+        "keyExpr":"TransactionTypeID",
+        "summaryConfig" : {
+            "totalItems": [
+             {
+                "column": "branch",
+                "summaryType": "count"
+             }
+            ]
+         }
+    }
+    

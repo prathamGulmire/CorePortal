@@ -1,0 +1,14 @@
+{
+    "data":[
+        {
+             "companyID":1,
+             "stateID":1,
+             "state":"Maharashrta",
+             "countryID":1,
+             "isActive":"Y",
+             "country": "India",
+             "userName": "string",
+             "status": "isActive"
+        }
+    ]
+}

@@ -1,0 +1,50 @@
+{
+    "data": [
+          
+          {
+            "LabelName": "Tax Namme",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"8",
+            "DefaultValues": null,
+            "DisplayExpr": "TaxName",
+            "ValueExpr": "TaxName",
+            "DataValues": null,
+            "maxLength":"100",
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Tax name is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Tax Rate",
+            "LabelLocation":"top",
+            "DataType": "NumberBox",
+            "size":"2",
+            "DefaultValues": null,
+            "DisplayExpr": "TaxRate",
+            "ValueExpr": "TaxRate",
+            "DataValues": null,
+            "maxLength":"10",
+            "format":"₹ #,##0.##",
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Tax Rate is required"
+                }
+            ],
+            "GetApi":""
+          }
+       ],
+          "ApiList":[{
+            "SaveApi":"ACTaxInfo/PostInsertACTaxInfo",
+            "UpdateApi":"ACTaxInfo/PostACTaxInfo",
+            "DeleteApi":"ACTaxInfo/PostDeleteACTaxInfo"
+         }
+        ]
+    }

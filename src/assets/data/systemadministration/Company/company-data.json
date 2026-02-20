@@ -1,0 +1,27 @@
+{
+    "data":[
+        {   "companyID":1,
+            "company":"Core info tech solution",
+            "shortName":"coreint",
+            "addressLine1":"rajarampuri,Kolhapur",
+            "addressLine2":"rajarampuri,Kolhapur",
+            "city":"Kolhapur",
+            "cityID":1,
+            "stateID":1,
+            "state":"maharashrta",
+            "country":"India",
+            "countryID":1,
+           "phone": "02312522960",
+            "email":"sales@coreint.com",
+            "url":"www.coreint.com",
+            "gstNo":"CGN0012345",
+            "financialYearFlag":"a",
+            "activeUserLimit": 0,
+            "licenseValidUpto":"2020-09-16 ",
+            "isActive":"Y",
+            "userName": "nishigandha",
+             "status": "isacvtive"
+        }
+        
+    ]
+}

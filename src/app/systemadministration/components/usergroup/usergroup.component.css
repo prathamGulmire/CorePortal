@@ -1,0 +1,15 @@
+ ::ng-deep.dx-button {
+    border-radius: 8px;
+    border-width: 2px;
+    border-style: solid;
+    font-size: 10px;
+}
+/*
+
+ ::ng-deep.dx-datagrid-borders > .dx-datagrid-headers {
+    border-top: 1px solid #ddd;
+    padding-right: 0px;
+    color: currentColor;
+    font-weight: bold;
+   
+} */

@@ -1,0 +1,42 @@
+{
+    "server" : "https://gcektestapi.core-campus.in/",
+    "apiUrl" : "api",
+    "serverWithApiUrl" : "https://gcektestapi.core-campus.in/api",
+    "pathUrl": "http://sapltest.com/proclaimDemo/",
+    "CreatedLoginID" : 2,
+    "UpdatedLoginID" :2,
+    "CompanyID":1,
+    "PhotoPath" : "",
+    "SignPath": "",
+    "Password" : "123456",    
+    "ApplicationTitle": "",
+    "AppLogoPath":"./assets/img/Demo Project Logo Small.jpg",
+    "LogoPath":"http://34.93.148.93:8082/logo1.png",
+    "Logo1":"http://192.168.0.253:91/assets/data/CoreLogo.jpg",
+    "Logo2":"http://192.168.0.253:91/assets/data/gifp.gif",
+    "ClientTitle": "Core Finanace",
+	"ImageSize":51200,
+    "SignSize" : 20480,
+    "FinancialYr":"2020-2021",
+    "mySettings" : { 
+                       "actions": {"add": false, "edit": false,"delete": false},
+                        "pager" : {"perPage" :12 },
+                        "attr"  : {"id":"table1", "class": "table table-bordered table-striped"},
+                       "columns": {}
+                    },
+    "months":[
+        {"id":"1","name":"Jan"},
+        {"id":"2","name":"Feb"},
+        {"id":"3","name":"Mar"},
+        {"id":"4","name":"Apr"},
+        {"id":"5","name":"May"},
+        {"id":"6","name":"Jun"},
+        {"id":"7","name":"Jul"},
+        {"id":"8","name":"Aug"},
+        {"id":"9","name":"Sep"},
+        {"id":"10","name":"Oct"},
+        {"id":"11","name":"Nov"},
+        {"id":"12","name":"Dec"}
+]
+    
+}

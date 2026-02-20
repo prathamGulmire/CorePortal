@@ -1,0 +1,11 @@
+<dx-toast
+    [(visible)]="isVisible"
+    [type]="type"
+    [message]="msg"
+    (onHiding)="onHiding($event)">
+    <dxo-position
+    my="top"
+    at="top"
+    of="#targetElement">
+</dxo-position>
+</dx-toast>

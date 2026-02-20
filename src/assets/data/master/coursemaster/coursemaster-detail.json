@@ -1,0 +1,45 @@
+{
+    "data": [
+          {
+            "LabelName": "Examination",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"8",
+            "DefaultValues": null,
+            "DisplayExpr": " Name",
+            "ValueExpr": "Name",
+            "DataValues": null,
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"course is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Short Name",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"4",
+            "DefaultValues": null,
+            "DisplayExpr": "ShortName",
+            "ValueExpr": "ShortName",
+            "DataValues": null,
+            "Validations":[
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Shortname is required"
+                }
+            ],
+            "GetApi":""
+          }            
+       ],
+          "ApiList":[{
+            "SaveApi":"Courses/SaveCourses",
+            "DeleteApi":""
+         }
+        ]
+    }

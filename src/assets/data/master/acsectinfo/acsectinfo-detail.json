@@ -1,0 +1,30 @@
+{
+    "data": [
+          
+          {
+            "LabelName": "Section Name",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"10",
+            "DefaultValues": null,
+            "DisplayExpr": "SectionName",
+            "ValueExpr": "SectionName",
+            "DataValues": null,
+            "maxLength":"100",
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Section name is required"
+                }
+            ],
+            "GetApi":""
+          }
+       ],
+          "ApiList":[{
+            "SaveApi":"ACSectionInfo/PostInsertACSectionInfo",
+            "UpdateApi":"ACSectionInfo/PostACSectionInfo",
+            "DeleteApi":"ACSectionInfo/PostDeleteACSectionInfo"
+         }
+        ]
+    }

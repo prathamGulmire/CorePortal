@@ -1,0 +1,31 @@
+{
+    "data": [
+          {
+          "dataField" : "reasonsname",
+          "caption" : "Reasons",
+          "width" :  "700",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          
+          {
+            "dataField" : "status",
+            "caption" : "Status",
+            "width" :  "500",
+            "dataType": "bit",
+            "allowFixing":"false" 
+          }
+    ],
+    "GetApi":"Reasons/GetReasonsList",
+    "keyExpr":"companyID",
+    "summaryConfig" : {
+        "totalItems": [
+          {
+            "column": "Reasons",
+            "summaryType": "count"
+         }
+        ]
+     }
+   
+  }

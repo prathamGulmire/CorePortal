@@ -1,0 +1,107 @@
+{
+    "data":[
+            {
+                "LabelName": "Address Type",
+                "LabelLocation":"top",
+                "DataType": "Dropdown",
+                "size":6,
+                "DefaultValues": [
+                    {
+                        "addressType":"1",
+                        "addressType1":"office"
+                    },
+                    {
+                        "addressType":"2",
+                        "addressType1":"Residances"
+                    },
+                    {
+                        "addressType":"3",
+                        "addressType1":"Site"
+                    }
+                ],
+                "DisplayExpr": "addressType1",
+                "ValueExpr": "addressType",
+                "DataValues": null,
+                "Validations": null,
+                "GetApi":""
+            },
+            {
+                "LabelName": "Address",
+                "LabelLocation":"top",
+                "DataType": "Textarea",
+                "DefaultValues": null,
+                "DisplayExpr": "address",
+                "ValueExpr": "address",
+                "size":12,
+                "DataValues": null,
+                "Validations": null,
+                "GetApi":""
+            },
+           
+            
+            {
+                "LabelName": "Country",
+                "LabelLocation":"top",
+                "DataType": "Dropdown",
+                "DefaultValues":null,
+                "DisplayExpr": "country",
+                "ValueExpr": "countryID",
+                "DataValues": null,
+                "size":4,
+                "Validations":null,
+                "GetApi":"Countries/GetCountriesList"
+             },
+             {
+                "LabelName": "State",
+                "LabelLocation":"top",
+                "DataType": "Dropdown",
+                "DefaultValues": null,
+                "DisplayExpr": "state",
+                "ValueExpr": "stateID",
+                "size":4,
+                "DataValues": null,
+                "Validations":null,
+                "GetApi":"States/GetStatesList"
+             },
+             {
+                    "LabelName": "City",
+                    "LabelLocation":"top",
+                    "DataType": "Dropdown",
+                    "DefaultValues":null,
+                    "DisplayExpr": "city",
+                    "ValueExpr": "cityID",
+                    "DataValues": null,
+                    "size":4,
+                    "Validations": null,
+                    "GetApi":"Cities/GetCitiesList"
+             },
+             {
+                "LabelName": "Pincode",
+                "LabelLocation":"top",
+                "DataType": "Textbox",
+                "DefaultValues": null,
+                "DisplayExpr": "pin",
+                "ValueExpr": "pin",
+                "size":4,
+                "DataValues": null,
+                "Validations": null,
+                "GetApi":""
+            },
+            {
+                "LabelName": "Status",
+                "LabelLocation":"top",
+                "DataType": "CheckBox",
+                "DefaultValues": ["Y"],
+                "DisplayExpr": "IsActive",
+                "ValueExpr": "IsActive",
+                "DataValues": "Y:IsActive",
+                "Validations": null,
+                "GetApi":""
+            }
+    ],
+    "ApiList":[{
+        "SaveApi":"Address/SaveAddress",
+        "DeleteApi":""
+     }
+    ]
+}

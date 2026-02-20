@@ -1,0 +1,273 @@
+{
+    "data": [
+           
+          {
+            "LabelName": "Prefix",
+            "DataType": "Textbox",
+            "LabelLocation":"top",
+            "DefaultValues": null,
+            "DisplayExpr": "Prefix",
+            "ValueExpr": "prefix",
+            "DataValues": null,
+            "size":4,
+            "Validations": [{
+                    "ValidationName":"required",
+                    "ValidationPattern":false,
+                    "ValidationMessage":"Prefix is required"
+            }],
+            "GetApi":""
+         },
+         {
+          "LabelName": "First Name",
+          "LabelLocation":"top",
+          "DataType": "Textbox",
+          "DefaultValues": null,
+          "DisplayExpr": "FirstName",
+          "ValueExpr": "firstName",
+          "DataValues": null,
+          "size":4,
+          "Validations": [
+            {
+                "ValidationType": "Required",
+                "ValidationPattern": null,
+                "ValidationMessage": "Enter valid FirstName"
+            },
+            {
+                "ValidationType": "String",
+                "ValidationPattern": true,
+                "ValidationMessage": "Accept only FirstName"
+            }],
+          "GetApi":""
+         },
+         {
+          "LabelName": "Last Name",
+          "LabelLocation":"top",
+          "DataType": "Textbox",
+          "DefaultValues": null,
+          "DisplayExpr": "LastName",
+          "ValueExpr": "lastName",
+          "DataValues": null,
+          "size":4,
+          "Validations": [
+            {
+                "ValidationType": "Required",
+                "ValidationPattern": null,
+                "ValidationMessage": "Enter valid LastName"
+            },
+            {
+                "ValidationType": "String",
+                "ValidationPattern": true,
+                "ValidationMessage": "Accept only LastName"
+            }],
+          "GetApi":""
+         },
+         {
+          "LabelName": "Address",
+          "LabelLocation":"top",
+          "DataType": "Address",
+          "DefaultValues": null,
+          "DisplayExpr": "Address",
+          "ValueExpr": "address",
+          "DataValues": null,
+          "size":12,
+          "Validations":null,
+          "GetApi":""
+         },
+         {
+          "LabelName": "Gender",
+          "LabelLocation":"top",
+          "DataType": "RadioButton",
+          "DefaultValues": [
+            { "gender": "F", "genderDetail": "Female" },
+            { "gender": "M", "genderDetail":"Male" }
+           ],
+          "DisplayExpr": "genderDetail",
+          "ValueExpr": "gender",
+          "DataValues": "",
+          "size":4,
+          "Validations": [{
+            "ValidationName":"required",
+            "ValidationPattern":false,
+            "ValidationMessage":"Gender is required"
+          }]
+         },
+         {
+          "LabelName": "Password",
+          "DataType": "Textbox",
+          "LabelLocation":"top",
+          "DefaultValues": null,
+          "DisplayExpr": "password",
+          "ValueExpr":  "password",
+          "DataValues": null,
+          "size":4,
+          "Validations": null
+       },
+         {
+          "LabelName": "Mobile Number",
+          "LabelLocation":"top",
+          "DataType": "Textbox",
+          "DefaultValues": null,
+          "DisplayExpr": "mobileNo",
+          "ValueExpr": "mobileNo",
+          "DataValues": null,
+          "size":4,
+          "Validations": [
+            {
+                "ValidationType": "Required",
+                "ValidationPattern": null,
+                "ValidationMessage": "Enter 10 digit Mobile Number"
+            },
+            {
+                "ValidationType": "Decimal",
+                "ValidationPattern": true,
+                "ValidationMessage": "Accept only MobileNo"
+            }],
+        "GetApi":""
+        },
+         {
+           "LabelName": "Primary Email",
+           "DataType": "Textbox",
+           "LabelLocation":"top",
+           "DefaultValues": null,
+           "DisplayExpr": "primaryEmail",
+           "ValueExpr": "primaryEmail",
+           "DataValues": null,
+           "size":4,
+           "Validations": [
+            {
+                "ValidationType": "Required",
+                "ValidationPattern": null,
+                "ValidationMessage": "Email is Required"
+            },
+            {
+              "ValidationType": "Email",
+              "ValidationPattern": true,
+              "ValidationMessage": "Accept only Email Address"
+            }
+         ]
+         },
+         {
+            "LabelName": "Designation",
+            "DataType": "Textbox",
+            "LabelLocation":"top",
+            "DefaultValues": null,
+            "DisplayExpr": "designation",
+            "ValueExpr": "designation",
+            "DataValues": null,
+            "size":4,
+            "Validations": null
+         },
+         {
+            "LabelName": "Department",
+            "DataType": "Textbox",
+            "LabelLocation":"top",
+            "DefaultValues": null,
+            "DisplayExpr": "department",
+            "ValueExpr": "department",
+            "DataValues": null,
+            "size":4,
+            "Validations": null
+         },
+         {
+            "LabelName": "User Group",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "DefaultValues": [
+              { "userGroupID": "1", "userGroup": "Admin" },
+              { "userGroupID": "2", "userGroup":"Examiner" }
+             ],
+            "DisplayExpr": "userGroup",
+            "ValueExpr": "userGroupID",
+            "DataValues":  "",
+            "size":4,
+            "Validations": [{
+              "ValidationName":"required",
+              "ValidationPattern":false,
+              "ValidationMessage":"UserGroup is required"
+           }],
+           "GetApi":""
+          },
+          {
+             "LabelName": "Examination",
+             "LabelLocation":"top",
+             "DataType": "Dropdown",
+             "DefaultValues": [
+               { "CourseId": "1", "CourseName": "Civil Services (Main) Examination 2020" }
+               
+              ],
+             "DisplayExpr": "CourseName",
+             "ValueExpr": "CourseId",
+             "DataValues":  "",
+             "size":4,
+             "Validations": null,
+            "GetApi":""
+           },
+           {
+            "LabelName": "Subject",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "DefaultValues": [
+              { "SubjectId": "1", "SubjectName": "General Studies Paper I" }            
+             ],
+            "DisplayExpr": "SubjectName",
+            "ValueExpr": "SubjectId",
+            "DataValues":  "",
+            "size":4,
+            "Validations": null,
+           "GetApi":""
+          },
+          {
+            "LabelName": "Is Admin",
+            "LabelLocation":"top",
+            "DataType": "CheckBox",
+            "DefaultValues": ["Y"],
+            "DisplayExpr": "isAdmin",
+            "ValueExpr": "isAdmin",
+            "DataValues": "Y:IsAdmin",
+            "size":4,
+            "Validations": null,
+            "GetApi":""
+           },
+        {
+          "LabelName": "Profile Pic",
+          "LabelLocation":"top",
+          "DataType": "ImageUpload",
+          "DefaultValues": null,
+          "DisplayExpr": "ProfilePic",
+          "ValueExpr": "profilepic",
+          "DataValues": null,
+          "Validations": null,
+          "size":4,
+          "GetApi":""
+         },
+         {
+          "LabelName": "Is Active",
+          "LabelLocation":"top",
+          "DataType": "CheckBox",
+          "DefaultValues": ["Y"],
+          "DisplayExpr": "isActive",
+          "ValueExpr": "isActive",
+          "DataValues": "Y:IsActive",
+          "size":4,
+          "Validations": null,
+          "GetApi":""
+         },
+        {
+          "LabelName": "Remark",
+          "DataType": "TextEditor",
+          "LabelLocation":"top",
+          "DefaultValues": null,
+          "DisplayExpr": "Remark",
+          "ValueExpr": "Remark",
+          "DataValues": null,
+          "size":12,
+          "Validations": null,
+          "GetApi":""
+        }
+        
+    ],
+    "ApiList":[{
+        "SaveApi":"Users/SaveUsers",
+        "DeleteApi":""
+     }]
+    }

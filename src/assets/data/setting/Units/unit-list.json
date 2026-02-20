@@ -1,0 +1,39 @@
+{
+    "data": [
+           {
+          "dataField" : "unit",
+          "caption" : "Unit",
+          "width" :  "500",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+          "dataField" : "unitCode",
+          "caption" : "UnitCode",
+          "width" :  "500",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+         
+          {
+          "dataField" : "status",
+          "caption" : "Status",
+          "width" :  "200",
+          "dataType": "bit",
+          "allowFixing":"false" 
+          }
+    ],
+        "GetApi":"Units/GetUnitsList",
+        "keyExpr":"companyID",
+        "summaryConfig" : {
+            "totalItems": [
+              {
+                "column": "Unit",
+                "summaryType": "count"
+            }
+            ]
+     }
+   
+  }

@@ -1,0 +1,38 @@
+.side-nav li:hover {
+    background: #334155;
+}
+
+.main-content {
+    padding: 20px;
+}
+
+.dx-drawer-content {
+    transform: translate(0px, 0px) !important;
+}
+
+.app-drawer {
+    height: 100vh;
+}
+
+.layout-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.header {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+    background: #1e293b;
+    color: white;
+    font-size: 18px;
+}
+
+.content {
+    flex: 1;
+    overflow: auto;
+    padding: 20px;
+    background: #f1f5f9;
+}

@@ -1,0 +1,41 @@
+<!-- Primary owner : Manjiree Patil  Date : 26/June/2020 -->
+<!-- Heading on the list page -->
+<div class="ibox" >
+    <div class="ibox-title myibox_title">
+        <h2>Privilege</h2>
+        <list-button 
+      [AddNew]="false" [coloumshow]="false"
+       ></list-button>
+    </div>
+  <!--Grid on the list page -->
+  
+  <div class="ibox-content myibox_content">
+    <div class="row">
+        <div class="col-lg-12">
+              <div class="GridScroll" *ngIf="tableshow || errorapi">
+              
+              <dx-data-grid
+                   id="gridContainer"
+                  [dataSource]="source"
+                  [columns]="cols"
+                  [showBorders]="true"
+                  [showRowLines]="true"
+                  [showColumnLines]="true"
+                  [summary]="summaryConfig"
+                  [hoverStateEnabled]="true"
+                  (onSelectionChanged)="selectionChangedHandler($event)" 
+                  (onRowClick)="selectionChangedHandler($event)">
+                
+                  <dxo-column-fixing [enabled]="true"></dxo-column-fixing>
+                  <dxo-selection mode="single"></dxo-selection>
+             
+                </dx-data-grid>
+            </div>
+        </div>
+     </div>
+  </div>
+  </div>
+  <!--Filter on the list page -->
+  <!-- <app-column-creation *ngIf="showColoumnWindow" [showColoumnWindow]="showColoumnWindow" 
+  (Add)=Add($event) (Hide)=hideModal($event)></app-column-creation> -->
+  

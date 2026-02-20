@@ -1,0 +1,17 @@
+{
+    "data": 
+    [
+           {
+            "dataField" : "userGroup",
+            "caption" : "User Group",
+            "width" :  "100",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left" 
+            }
+           
+    ],
+    "GetApi":["./assets/data/systemadministration/UserGroup/usergroup-data.json"],
+    "keyExpr":"UserID",
+    "summaryConfig" :null
+}

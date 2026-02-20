@@ -1,0 +1,47 @@
+{
+    "data": [
+          {
+          "dataField" : "country",
+          "caption" : "Country",
+          "width" :  "300",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+          "dataField" : "state",
+          "caption" : "State",
+          "width" :  "300",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+          "dataField" : "city",
+          "caption" : "City",
+          "width" :  "300",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+        
+          {
+          "dataField" : "status",
+          "caption" : "Status",
+          "width" :  "200",
+          "dataType": "bit",
+          "allowFixing":"false" 
+          }
+    ],
+        "GetApi":["./assets/data/setting/Cities/cities-data.json"],
+        "keyExpr":"companyID",
+        "summaryConfig" : {
+            "totalItems": [
+              {
+                "column": "Country",
+                "summaryType": "count"
+            }
+            ]
+     }
+   
+  }

@@ -1,0 +1,41 @@
+{
+    "data": [
+        
+          {
+          "dataField" : "HeadName",
+          "caption" : "Head/Party Name",
+          "width" :  "150",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+            "dataField" : "City",
+            "caption" : "City",
+            "width" :  "60",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left" 
+          },
+          {
+            "dataField" : "BankName",
+            "caption" : "Bank Name",
+            "width" :  "100",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left" 
+          }
+        ],
+        "GetApi":["ACPartyInfo/GetACPartyInfoList"],
+        "ViewApi":"ACPartyInfo/GetACPartyInfoListByID",
+        "keyExpr":"PartyInfoID",
+        "summaryConfig" : {
+            "totalItems": [
+             {
+                "column": "branch",
+                "summaryType": "count"
+             }
+            ]
+         }
+    }
+    

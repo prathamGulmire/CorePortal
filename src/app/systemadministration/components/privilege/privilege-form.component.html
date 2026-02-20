@@ -1,0 +1,61 @@
+<!-- Primary owner : Manjiree Patil  Date : 26/June/2020 -->
+<!-- Heading of the Form -->
+<div class="ibox ">
+    <div class="ibox-title myibox_title">
+        <h2 style="margin-top: 2px;">Privilege Form - {{privilegeData.userGroup}}</h2>
+        <form-button [deleteShow]="false" (Save)="onSubmit($event)" (Delete)="DeleteRecord()"
+        (Close)="close()" ></form-button> 
+    </div>
+    <!-- Form -->
+   <div class="ibox-content myibox_content">
+    <div class="row">
+      <div class="col-lg-12">
+         <div class="GridScroll" *ngIf="tableshow">
+          <dx-data-grid 
+          id="gridContainer"
+          [dataSource]="Source"
+          [allowColumnReordering]="true"
+          [showBorders]="true"
+          (onEditorPreparing)="onEditorPreparing($event)">    
+          <dxi-column dataField="program" caption="Program" [allowEditing]="false"></dxi-column>
+          <dxi-column dataType="boolean" editorType="dxCheckBox" dataField="isCreate" caption="Add" [width]="70"></dxi-column>
+          <dxi-column dataType="boolean" editorType="dxCheckBox" dataField="isUpdate" caption="Update" [width]="70"></dxi-column>
+          <dxi-column dataType="boolean" editorType="dxCheckBox" dataField="isDelete" caption="View"[width]="70"></dxi-column>
+          <dxi-column dataType="boolean" editorType="dxCheckBox" dataField="isViewOnly" caption="View"[width]="70"></dxi-column>
+          <dxi-column dataField="module" [groupIndex]="0" [allowSorting]="false" [allowEditing]="false"></dxi-column>
+          <dxo-editing mode="cell" [allowUpdating]="true"></dxo-editing>
+          <dxo-search-panel [visible]="true"></dxo-search-panel>
+          <dxo-paging [pageSize]="10"></dxo-paging>
+          <dxo-group-panel [visible]="true"></dxo-group-panel>
+          <dxo-grouping #expand [autoExpandAll]="true"></dxo-grouping>
+          
+        </dx-data-grid>
+        </div>
+        </div>
+        </div>
+            <!-- <form (submit)="onSubmit($event)"  method="POST" enctype="multipart/form-data">
+                     <div class="row">
+                         <div class="col-md-4" *ngFor="let field of fields">
+                              <div [ngSwitch]="field.DataType">
+                                <app-autocomplete [field]=field [group]="PrivilegeForm" *ngSwitchCase="'Autocomplete'"></app-autocomplete>
+                                <app-select [field]=field [group]="PrivilegeForm" *ngSwitchCase="'Dropdown'" (event)="SelectionChange($event)"></app-select>
+                                <app-multiselect [field]=field [group]="PrivilegeForm" *ngSwitchCase="'MultiselectDropdown'" (event)="SelectionChange($event)"></app-multiselect>
+                                <app-input [field]="field" [group]="PrivilegeForm" *ngSwitchCase="'Textbox'"></app-input>
+                                <app-date [field]="field" [group]="PrivilegeForm" *ngSwitchCase="'Date'"></app-date>
+                                <app-checkbox [field]="field" [group]="PrivilegeForm" *ngSwitchCase="'CheckBox'"></app-checkbox>
+                              </div>
+                            </div>
+                          
+                           
+                     </div>
+                 
+            </form> -->
+   </div>
+</div>
+ 
+ 
+ 
+ 
+
+  
+       

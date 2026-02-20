@@ -1,0 +1,17 @@
+{
+    "data":[
+        {
+            "companyID": 0,
+            "cityID": 3,
+            "city": "Kolhapur",
+            "stateID": 1,
+            "countryID": 1,
+            "isActive": "Y",
+            "state": "Maharashtra",
+            "country": "India",
+            "status": "Active",
+            "userName": "hi"
+        }
+
+    ]
+}

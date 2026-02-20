@@ -1,0 +1,166 @@
+{
+    "data": [
+          {
+            "LabelName": "Voucher No.",
+            "LabelLocation":"top",
+            "DataType": "NumberBox",
+            "size":"2",
+            "DefaultValues": null,
+            "DisplayExpr": "TransactionVoucherNoString",
+            "ValueExpr": "TransactionVoucherNoString",
+            "DataValues": null,
+            "Validations": [
+              {
+              "ValidationName":"required",
+              "ValidationPattern":false,
+              "ValidationMessage":"Voucher No. is required"
+              }
+          ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Voucher Date",
+            "LabelLocation":"top",
+            "DataType": "Date",
+            "size":"2",
+            "DefaultValues": null,
+            "DisplayExpr": "TransactionDate",
+            "ValueExpr": "TransactionDate",
+            "DataValues": null,
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Voucher Date is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Cheque No.",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"2",
+            "DefaultValues": null,
+            "DisplayExpr": "TransactionChequeNo",
+            "ValueExpr": "TransactionChequeNo",
+            "DataValues": null,
+            "maxLength":"15",
+            "Validations": [],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Cheque Date",
+            "LabelLocation":"top",
+            "DataType": "Date",
+            "size":"2",
+            "DefaultValues": null,
+            "DisplayExpr": "TransactionChequeDate",
+            "ValueExpr": "TransactionChequeDate",
+            "DataValues": null,
+            "Validations": [],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Section Name",
+            "LabelLocation": "top",
+            "DataType": "Dropdown",
+            "DefaultValues": null,
+            "DisplayExpr": "SectionName",
+            "ValueExpr": "SectionInfoID",
+            "size":8,
+            "DataValues": null,
+            "Validations": [
+              {
+              "ValidationName":"required",
+              "ValidationPattern":false,
+              "ValidationMessage":"Section Name is required"
+              }
+          ],
+            "GetApi":""
+          },
+          {
+            "LabelName":"Account Head",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "DefaultValues": null,
+            "DisplayExpr": "HeadName",
+            "ValueExpr": "HeadInfoIDBank",
+            "DataValues": null,
+            "size":8,
+            "Validations": [
+              {
+                  "ValidationName":"required",
+                  "ValidationPattern":false,
+                  "ValidationMessage":"Account Head is required"
+              }
+            ],
+            "GetApi":""
+          },
+
+          {
+            "LabelName": "Balance Amt. ",
+            "LabelLocation": "top",
+            "size":"2",
+            "DataType": "NumberBox",
+            "DefaultValues": null,
+            "DisplayExpr": "ClosingBalanceAmount",
+            "ValueExpr": "ClosingBalanceAmount",
+            "DataValues": null,
+            "Validations": [],
+            "GetApi":"",
+            "Format": "#.00",
+            "maxLength":10
+          },
+          {
+            "LabelName": "Credit Amount",
+            "LabelLocation": "top",
+            "size":"2",
+            "DataType": "NumberBox",
+            "DefaultValues": null,
+            "DisplayExpr": "TransactionCrAmount",
+            "ValueExpr": "TransactionCrAmount",
+            "Format": "#.00",
+            "DataValues": null,
+            "Validations": [
+              {
+              "ValidationName":"required",
+              "ValidationPattern":false,
+              "ValidationMessage":"Credit Amount is required"
+              }],
+            "GetApi":"",
+            "maxLength":10
+          },
+          {
+            "LabelName":"Narration",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "DefaultValues": null,
+            "DisplayExpr": "NarrationName",
+            "ValueExpr": "NarrationInfoID",
+            "DataValues": null,
+            "size":8,
+            "Validations": [],
+            "GetApi":""
+          },
+          {
+            "LabelName":"Description",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "DefaultValues": null,
+            "DisplayExpr": "TransactionDescription",
+            "ValueExpr": "TransactionDescription",
+            "DataValues": null,
+            "size":8,
+            "Validations": [],
+            "GetApi":""
+          }
+       ],
+        "ApiList":[{
+            "SaveApi":"ACTransactionBank/PostInsertACBankPayment",
+            "UpdateApi":"ACTransactionBank/PostACBankPayment",
+            "DeleteApi":"ACTransactionBank/PostDeleteACTransactionBank"
+         }
+        ]
+        
+  }

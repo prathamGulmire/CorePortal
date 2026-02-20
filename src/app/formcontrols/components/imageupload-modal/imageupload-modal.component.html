@@ -1,0 +1,42 @@
+
+<div id="fileuploader-container">
+
+         <dx-button
+                type="success"
+                class="default"
+                text="Profilepic"
+                (onClick)="showInfo($event)">
+        </dx-button>
+    <dx-popup
+            [width]="500"
+            [height]="400"
+            [showTitle]="true"
+            title="ProfilePic Upload"
+            [dragEnabled]="false"
+            [closeOnOutsideClick]="true"
+            [(visible)]="popupVisible">
+          <div *dxTemplate="let data of 'content'">
+       
+    
+              <input type="file" (change)="fileChangeEvent($event)" />
+                <div class="row" style="margin-top: 15px;">
+                  <div class="text-center col-md-8">
+                        <h5>Crop Image</h5>
+                        <image-cropper 
+                        [imageChangedEvent]="imageChangedEvent" 
+                        [maintainAspectRatio]="true" 
+                        [aspectRatio]="4 / 4"
+                        [resizeToWidth]="100" 
+                        format="png" 
+                        (imageLoaded)="imageLoaded()"
+                        (cropperReady)="cropperReady()" 
+                        (loadImageFailed)="loadImageFailed()"></image-cropper>
+                   </div>
+                 <div class="text-center col-md-4">
+                      <h5>Preview</h5>
+                     <img [src]="croppedImage" />
+                 </div>
+  </div>
+   </div>
+ </dx-popup>
+  </div>

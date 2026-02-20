@@ -1,0 +1,22 @@
+{
+    "data":[
+        {
+            "userGroupID": 1,
+            "companyID": 1,
+            "userGroup": "Admin",
+            "isActive": "y",
+            "company": "string",
+            "status": "Active"
+  
+        },
+        {
+            "userGroupID": 2,
+            "companyID": 1,
+            "userGroup": "Examiner",
+            "isActive": "y",
+            "company": "string",
+            "status": "Active"
+  
+        }
+    ]
+}

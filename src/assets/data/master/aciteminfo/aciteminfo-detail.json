@@ -1,0 +1,92 @@
+{
+    "data": [
+          
+          {
+            "LabelName": "Item Name",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"10",
+            "DefaultValues": null,
+            "DisplayExpr": "ItemName",
+            "ValueExpr": "ItemName",
+            "DataValues": null,
+            "maxLength":"100",
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Item name is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Tax Rate",
+            "LabelLocation":"top",
+            "DataType": "NumberBox",
+            "size":"2",
+            "DefaultValues": null,
+            "DisplayExpr": "TaxRate",
+            "ValueExpr": "TaxRate",
+            "DataValues": null,
+            "maxLength":"10",
+            "format":"₹ #,##0.##",
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Tax Rate is required"
+                }
+            ],
+            "GetApi":""
+          }
+          ,
+          {
+            "LabelName": "Opening Qty.",
+            "LabelLocation":"top",
+            "DataType": "NumberBox",
+            "size":"2",
+            "DefaultValues": null,
+            "DisplayExpr": "OpeningQuantity",
+            "ValueExpr": "OpeningQuantity",
+            "DataValues": null,
+            "maxLength":"10",
+            "format":"₹ #,##0.##",
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Opening Qty is required"
+                }
+            ],
+            "GetApi":""
+          }
+          ,
+          {
+            "LabelName": "Opening Amt.",
+            "LabelLocation":"top",
+            "DataType": "NumberBox",
+            "size":"2",
+            "DefaultValues": null,
+            "DisplayExpr": "OpeningAmount",
+            "ValueExpr": "OpeningAmount",
+            "DataValues": null,
+            "maxLength":"10",
+            "format":"##0.##",
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Opening Amount is required"
+                }
+            ],
+            "GetApi":""
+          }
+       ],
+          "ApiList":[{
+            "SaveApi":"ACItemInfo/PostInsertACItemInfo",
+            "UpdateApi":"ACItemInfo/PostACItemInfo",
+            "DeleteApi":"ACItemInfo/PostDeleteACItemInfo"
+         }
+        ]
+    }

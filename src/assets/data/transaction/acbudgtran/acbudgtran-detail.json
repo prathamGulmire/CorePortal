@@ -1,0 +1,211 @@
+{
+    "data": [
+          {
+            "LabelName":"Section",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "DefaultValues": [],
+            "DisplayExpr": "SectionName",
+            "ValueExpr": "SectionInfoID",
+            "DataValues": null,
+            "size":5,
+            "Validations": [
+              {
+              "ValidationName":"required",
+              "ValidationPattern":false,
+              "ValidationMessage":"Section is required"
+              }
+          ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Budget Name",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":5,
+            "DefaultValues": null,
+            "DisplayExpr": "BudgetName",
+            "ValueExpr": "BudgetName",
+            "DataValues": null,
+            "disabled":true,
+            "GetApi":""
+          },
+
+          {
+            "LabelName": "Budget Date",
+            "LabelLocation":"top",
+            "DataType": "Date",
+            "size":"2",
+            "DefaultValues": null,
+            "DisplayExpr": "BudgetDate",
+            "ValueExpr": "BudgetDate",
+            "DataValues": null,
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Budget Date is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Budget Amount",
+            "LabelLocation": "top",
+            "size":"2",
+            "DataType": "NumberBox",
+            "DefaultValues": null,
+            "DisplayExpr": "BudgetAmount",
+            "ValueExpr": "BudgetAmount",
+            "Format": "#.00",
+            "DataValues": null,
+            "Validations": [
+              {
+              "ValidationName":"required",
+              "ValidationPattern":false,
+              "ValidationMessage":"Budget Amount is required"
+              }],
+            "GetApi":"",
+            "maxLength":10
+          },
+          {
+            "LabelName": "Budget Description",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"6",
+            "DefaultValues": null,
+            "DisplayExpr": "BudgetDescription",
+            "ValueExpr": "BudgetDescription",
+            "DataValues": null,
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Budget Description is required"
+                }
+            ],
+            "GetApi":""
+          },
+          
+          {
+            "LabelName": "Budget Period From",
+            "LabelLocation":"top",
+            "DataType": "Date",
+            "size":"2",
+            "DefaultValues": null,
+            "DisplayExpr": "BudgetPeriodFrom",
+            "ValueExpr": "BudgetPeriodFrom",
+            "DataValues": null,
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Budget Period From is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Budget Period To",
+            "LabelLocation":"top",
+            "DataType": "Date",
+            "size":"2",
+            "DefaultValues": null,
+            "DisplayExpr": "BudgetPeriodTo",
+            "ValueExpr": "BudgetPeriodTo",
+            "DataValues": null,
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Budget Period To is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName":"Revised Budget",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "DefaultValues": [
+                {
+                "BudgetRevisedDesc":"Yes",
+                "BudgetRevised":"Y"
+                },
+                {
+                    "BudgetRevisedDesc":"No",
+                    "BudgetRevised":"N"
+                }
+            ],
+            "DisplayExpr": "BudgetRevisedDesc",
+            "ValueExpr": "BudgetRevised",
+            "DataValues": null,
+            "size":3,
+            "Validations": [],
+            "GetApi":""
+            
+          },
+          {
+            "LabelName":"Revised Budget Description",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "DefaultValues": [],
+            "DisplayExpr": "BudgetDescriptionName",
+            "ValueExpr": "BudgetRevisedReferance",
+            "DataValues": null,
+            "size":3,
+            "Validations": [],
+            "GetApi":"",
+            "disabled":true,
+            "Isvisible":false
+          },
+          {
+            "LabelName":"Budget Pass L1",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "DefaultValues": [
+                {
+                "BudgPassDesc":"Yes",
+                "PassingLevel1":"Y"
+                },
+                {
+                    "BudgPassDesc":"Rejected",
+                    "PassingLevel1":"R"
+                }
+            ],
+            "DisplayExpr": "BudgPassDesc",
+            "ValueExpr": "PassingLevel1",
+            "DataValues": null,
+            "size":2,
+            "Validations": [],
+            "GetApi":""
+          },
+          {
+            "LabelName":"Budget Pass L2",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "DefaultValues": [
+                {
+                "BudgPassDesc":"Yes",
+                "PassingLevel2":"Y"
+                },
+                {
+                    "BudgPassDesc":"Rejected",
+                    "PassingLevel2":"R"
+                }
+            ],
+            "DisplayExpr": "BudgPassDesc",
+            "ValueExpr": "PassingLevel2",
+            "DataValues": null,
+            "size":2,
+            "Validations": [],
+            "GetApi":""
+          }
+       ],
+          "ApiList":[{
+            "SaveApi":"ACBudgetTransaction/PostInsertACBudgetTransaction",
+            "UpdateApi":"ACBudgetTransaction/PostACBudgetTransaction",
+            "DeleteApi":"ACBudgetTransaction/PostDeleteACBudgetTransaction"
+         }
+        ]
+    }

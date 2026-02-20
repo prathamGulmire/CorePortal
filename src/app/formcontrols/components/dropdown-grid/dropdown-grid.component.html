@@ -1,0 +1,31 @@
+    <div class="form-group">
+    <label>Dropdown grid</label>
+    <angular2-multiselect [data]="MainTableData" [(ngModel)]="selectedItems1" [settings]="settings1" (onSelect)="onItemSelect($event)" (onDeSelect)="OnItemDeSelect($event)"  (onSelectAll)="onSelectAll($event)" (onDeSelectAll)="onDeSelectAll($event)">
+      <!--   <c-badge> 
+                  <ng-template let-item="item">
+                      <label style="margin: 0px;">{{item.Name}}</label>
+                  </ng-template>
+        </c-badge> -->
+        <c-item>
+            <ng-template let-item="item">
+                <table class="table" id="myTable">
+                    <thead *ngIf="item.columnHeaderShow">
+                        <tr>
+                            <th *ngFor="let column of MainTableColumnList">
+                                {{column.ColumnLabel}}
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody> 
+                        <tr>
+                            <td *ngFor="let column of MainTableColumnList;">
+                                {{item[column.Value]}}
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </ng-template>
+        </c-item>
+      </angular2-multiselect>
+</div>
+

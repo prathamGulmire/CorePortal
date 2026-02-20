@@ -1,0 +1,39 @@
+{
+    "data": [
+       {
+          "dataField" : "area",
+          "caption" : "Area",
+          "width" :  "500",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+            "dataField" : "branch",
+            "caption" : "Branch",
+            "width" :  "500",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left" 
+            },
+
+          {
+            "dataField" : "status",
+            "caption" : "Status",
+            "width" :  "200",
+            "dataType": "bit",
+            "allowFixing":"false" 
+          }
+    ],
+    "GetApi":["./../assets/data/setting/Area/area-data.json"],
+    "keyExpr":"id",
+    "summaryConfig" : {
+        "totalItems": [
+          {
+            "column": "Area",
+            "summaryType": "count"
+         }
+        ]
+     }
+   
+  }

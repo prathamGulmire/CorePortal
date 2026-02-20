@@ -1,0 +1,274 @@
+<!--<div style="width: 98vw;">
+    <div class="loginPage">
+        <header>
+            <div class="row topbar_row_section">
+                <div class="container" style="min-width: 100%;margin-left:10px;">
+                    <div class="row">
+                        <div class="col-md-10">
+                            <div class="logo-with-name">
+                                <img src='{{logoPath}}' alt="">
+                                <img src='../../../../assets/img/logo.png' alt="">
+                                <span class="university-name">{{Configuration.ApplicationTitle}}</span>
+                            </div>
+                        </div>
+                        <div class="col-md-2 float-right">
+                            <div class="form-group">
+                                <select class="form-control" [ngModel]="selectedLang"
+                                    (change)="selectionChangedLanguage($event.target.value)">
+                                    <option value="En">English</option>
+                                    <option value="Mr">Marathi</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="container login-container">
+            <div class="column1 color1">
+                <div class="comp-name">
+                    <img src="{{Configuration.Logo1}}" class="imglogin" alt="Core-Campus">
+                </div>
+                <img src="{{Configuration.Logo2}}" class="imgadmi" alt="Admission">
+                <img src="../../../../assets/img/gifp.gif" class="imgadmi" alt="Admission">
+            </div>
+            <div class="column2 color2" style="padding-top: 1px;text-align:center ;">
+                <div class="login-logo">
+                </div>
+                <h2 class="loginname">{{LanguageLabel.Account}} {{LanguageLabel.Login}}</h2>
+                <form class="m-t" id="form" [formGroup]="loginForm" (ngSubmit)="login()">
+                    <div formGroupName="userData">
+                        <div class="form-group">
+                            <div class="input-group input-group-sm txtspace">
+                                <span class="input-group-addon"><i class="fa fa-user"></i></span>
+                                <input id="username" formControlName="userName" type="text" style="color:black;"
+                                    class="form-control sm borderform" name="username" auto-focus
+                                    placeholder="Enter UserName" required maxlength="30">
+                            </div>
+
+                            <span
+                                *ngIf="!signupForm.get('userData.username').valid && signupForm.get('userData.username').touched"
+                                class="help-block"><i class="fa fa-warning"></i>Please enter a valid Username!
+                            </span>
+                        </div>
+
+                        <div class="form-group">
+                            <div class="input-group input-group-sm txtspace">
+                                <span class="input-group-addon"><i class="fa fa-lock"></i></span>
+                                <input id="password" type="password" formControlName="password" style="color:black;"
+                                    autocomplete="off" class="form-control sm borderform" name="password"
+                                    placeholder="Enter Password" required maxlength="25">
+                            </div>
+
+                            <span
+                                *ngIf="!signupForm.get('userData.password').valid && signupForm.get('userData.password').touched"
+                                class="help-block">
+                                <i class="fa fa-warning"></i>Please enter a valid Password!
+                            </span>
+                        </div>
+                        <div class="form-group row space" style="padding-left: 150px;">
+                            <div class="capbox col-md-6">
+                                <div id="CaptchaDiv" oncopy="return false"></div>
+                                <div class="capbox-inner">
+                                    <b style="font-size:120%;">
+                                        Type the Above text
+                                    </b>
+                                    <input type="hidden" id="txtCaptcha" [(value)]="txtCaptcha">
+                                    <div class="form-group">
+                                        <input type="text" class="form-control" id="CaptchaInput" name="CaptchaInput"
+                                            style="font-size: 18px; background-color: white;"
+                                            formControlName="CaptchaInput" autocomplete="off">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <button type="button" class="fa fa-refresh"
+                                    style="padding: 5px 10px; border: 1px white ridge;"
+                                    (click)="RefreshCaptchaClick()"></button>
+                            </div>
+                        </div>
+
+                        <button type="submit" style="width: 100%" class="btn btn-sm btn-primary btn-theme"
+                            [disabled]="!(loginForm.valid && loginForm.touched)">Login</button>
+                        <br /> <br />
+                        <a style="color: blueviolet;" class="dark-link">Forgot UserName/Password</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+<footer class="public-footer">
+    <a href="http://www.coreint.com" target="_blank"
+        style="color:firebrick; font-weight:500; font-size:14px;">Core-Campus</a>
+</footer> -->
+
+<div class="loginPage">
+
+  <header>
+    <div class="row topbar_row_section">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-8">
+            <div class="logo-with-name">
+              <!-- <img [src]="UniversityImgPath" alt=""> -->
+              <img src="./../../../../assets/img/logo.png" alt="">
+              <span class="university-name">{{ UniversityName }}</span>
+            </div>
+          </div>
+
+          <div class="col-md-4 f-right">
+            <div class="col-md-3"></div>
+            <div class="col-md-3"></div>
+            <div class="col-md-3"></div>
+
+            <div class="col-md-3">
+              <div class="form-group">
+                <select class="form-control"
+                        [(ngModel)]="SelectedLanguage"
+                        (change)="changelanguage(SelectedLanguage)">
+                  <option value="En">English</option>
+                  <option value="Mr">Marathi</option>
+                </select>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- LOGIN BODY -->
+
+  <div class="container login-container">
+
+    <div class="column1 color1">
+      <div class="comp-name"></div>
+      <!-- <img src="../../contents/img/gifp.gif" class="imgadmi" alt="Admission"> -->
+       <img src="./../../../../assets/img/gifp.gif" class="imgadmi" alt="Admission">
+    </div>
+
+    <div class="column2 color2">
+
+      <h3 class="headings">
+        {{ LanguageLabel?.LoginText[0]?.name }}
+      </h3>
+
+      <div class="login-form-2">
+
+        <!-- USERNAME -->
+        <div class="form-group">
+          <div class="input-group input-group-sm txtspace">
+            <span class="input-group-addon">
+              <i class="fa fa-user"></i>
+            </span>
+
+            <input type="text"
+                   class="form-control sm borderform"
+                   name="username"
+                   [(ngModel)]="loginModel.userName"
+                   (keypress)="keyLogin($event)"
+                   (keydown)="ClearErrorText()"
+                   placeholder="{{LanguageLabel?.UserName[0]?.placeholder}}"
+                   maxlength="30">
+          </div>
+
+          <small class="text-danger">{{ userNamemessage }}</small>
+        </div>
+
+        <!-- PASSWORD -->
+        <div class="form-group">
+          <div class="input-group input-group-sm txtspace">
+            <span class="input-group-addon">
+              <i class="fa fa-lock"></i>
+            </span>
+
+            <input type="password"
+                   autocomplete="off"
+                   class="form-control sm borderform"
+                   name="password"
+                   [(ngModel)]="loginModel.password"
+                   (keypress)="keyLogin($event)"
+                   (keydown)="ClearErrorText()"
+                   placeholder="{{LanguageLabel?.Password[0]?.placeholder}}"
+                   maxlength="25">
+          </div>
+
+          <small class="text-danger">{{ passwordmessage }}</small>
+        </div>
+
+        <!-- GENERATE OTP -->
+        <div class="form-group">
+          <button type="button"
+                  class="btn btn-sm btn-primary btn-theme"
+                  (click)="GenerateOTP()">
+            Generate OTP
+          </button>
+        </div>
+
+        <!-- OTP -->
+        <div class="form-group">
+          <input class="form-control sm"
+                 [(ngModel)]="loginModel.OTP"
+                 [disabled]="OTPDisable"
+                 placeholder="Enter OTP">
+        </div>
+
+        <!-- LOGIN BUTTON -->
+        <div class="form-group btnlogin">
+          <button type="button"
+                  class="btn btn-sm btn-primary btn-theme"
+                  style="width:300px;"
+                  [disabled]="logindisable"
+                  (click)="login()">
+            {{ LanguageLabel?.Login[0]?.name }}
+          </button>
+
+          <!-- <img src="../../../contents/img/loading.gif"
+               *ngIf="LoadImg"
+               class="loading"> -->
+        </div>
+
+        <!-- FORGOT -->
+        <div class="form-group btnlogin">
+          <a (click)="ForgetPasswordChange()"
+             class="dark-link">
+            {{ LanguageLabel?.ForgotUsernamePassword[0]?.name }}
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- SIMPLE ALERT MODAL (Angular replacement) -->
+  <div *ngIf="showmodal" class="custom-modal">
+    <div class="modal-box">
+      <h4>{{ alertTitle }}</h4>
+      <p>{{ alertmsg }}</p>
+
+      <button *ngIf="!forconfirm"
+              class="btn btn-primary"
+              (click)="okclick()">OK</button>
+
+      <button *ngIf="forconfirm"
+              class="btn btn-danger"
+              (click)="yesclick()">Yes</button>
+
+      <button *ngIf="forconfirm"
+              class="btn btn-secondary"
+              (click)="noclick()">No</button>
+    </div>
+  </div>
+
+</div>
+
+<footer class="public-footer">
+  <a href="http://www.coreint.com"
+     target="_blank"
+     style="color:firebrick;font-weight:500;font-size:14px;">
+     Core-Examin
+  </a>
+</footer>

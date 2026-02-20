@@ -1,0 +1,42 @@
+{
+    "data": [
+          {
+            "LabelName": "Section Name",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "size":"5",
+            "DefaultValues": null,
+            "DisplayExpr": "SectionName",
+            "ValueExpr": "SectionInfoID",
+            "DataValues": null,
+            "Validations": [ {
+              "ValidationName":"required",
+              "ValidationPattern":false,
+              "ValidationMessage":"Section is required"
+              }],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Budget Level",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "size":"5",
+            "DefaultValues": null,
+            "DisplayExpr": "BudgetName",
+            "ValueExpr": "BudgetInfoID",
+            "DataValues": null,
+            "Validations": [ {
+              "ValidationName":"required",
+              "ValidationPattern":false,
+              "ValidationMessage":"Budget is required"
+              }],
+            "GetApi":""
+          }
+       ],
+          "ApiList":[{
+            "SaveApi":"ACBudgetInfo/PostInsertACSectionBudgetInfoNew",
+            "UpdateApi":"ACBudgetInfo/PostACSectionBudgetInfo",
+            "DeleteApi":"ACBudgetInfo/PostDeleteACSectionBudgetInfo "
+         }
+        ]
+    }

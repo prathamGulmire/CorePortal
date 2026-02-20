@@ -1,0 +1,44 @@
+<h2>Government College of Engineering, Karad</h2>
+<dx-drawer
+  class="app-drawer"
+  [opened]="isDrawerOpen"
+  [openedStateMode]="drawerMode"
+  revealMode="slide"
+  [shading]="drawerMode === 'over'"
+  [closeOnOutsideClick]="drawerMode === 'over'"
+  template="menu">
+
+  <!-- Sidebar -->
+  <div *dxTemplate="let data of 'menu'" style="height: 100%;">
+    <h4 style="margin-left: 20px;">Home</h4>
+    <dx-tree-view
+      [items]="menuItems"
+      displayExpr="text"
+      selectionMode="single"
+      expandEvent="click"
+      (onItemClick)="navigate($event)">
+    </dx-tree-view>
+  </div>
+
+  <!-- Main Layout -->
+  <div class="layout-container">
+
+    <!-- Header -->
+    <div class="header">
+      <dx-button
+        icon="menu"
+        stylingMode="text"
+        (onClick)="toggleDrawer()">
+      </dx-button>
+
+      <span class="app-title">Grievance App</span>
+    </div>
+
+    <!-- Routed Content -->
+    <div class="content">
+      <router-outlet></router-outlet>
+    </div>
+
+  </div>
+
+</dx-drawer>

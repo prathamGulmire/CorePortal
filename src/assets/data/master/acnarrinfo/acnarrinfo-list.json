@@ -1,0 +1,25 @@
+{
+    "data": [
+        
+          {
+          "dataField" : "NarrationName",
+          "caption" : "Narration name",
+          "width" :  "300",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          }
+        ],
+        "GetApi":["ACNarrationInfo/GetACNarrationInfoList"],
+        "ViewApi":"ACNarrationInfo/GetACNarrationInfoListByID",
+        "keyExpr":"NarrationInfoID",
+        "summaryConfig" : {
+            "totalItems": [
+             {
+                "column": "branch",
+                "summaryType": "count"
+             }
+            ]
+         }
+    }
+    

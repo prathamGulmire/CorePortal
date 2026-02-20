@@ -1,0 +1,104 @@
+{
+    "data": [
+          {
+            "LabelName": "Branch",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"8",
+            "DefaultValues": null,
+            "DisplayExpr": " branch",
+            "ValueExpr": "branch",
+            "DataValues": null,
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Branch is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Short Name",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"4",
+            "DefaultValues": null,
+            "DisplayExpr": "shortName",
+            "ValueExpr": "shortName",
+            "DataValues": null,
+            "Validations":[
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Shortname is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Perment Address",
+            "LabelLocation":"top",
+            "size":"12",
+            "DataType": "Address",
+            "DefaultValues": null,
+            "DisplayExpr": "addressLine1",
+            "ValueExpr": "addressLine1",
+            "DataValues": null, 
+            "Validations":null,
+            "GetApi":""
+           },
+           {
+            "LabelName": "Phone No",
+            "size":"4",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "DefaultValues": null,
+            "DisplayExpr": "phone",
+            "ValueExpr": "phone",
+            "DataValues": null,
+            "Validations": null,
+            "GetApi":""
+          },
+          {
+            "LabelName": "GST NO",
+            "size":"4",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "DefaultValues": null,
+            "DisplayExpr": "gstNo",
+            "ValueExpr": "gstNo",
+            "DataValues": null,
+            "Validations": [
+                  {
+                      "ValidationType": "Required",
+                      "ValidationPattern": null,
+                      "ValidationMessage": "Enter Valid GST No"
+                  },
+                  {
+                    "ValidationType": "GSTNo",
+                    "ValidationPattern":  true,
+                    "ValidationMessage": "Accept only GSTNo"
+                  } 
+                ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "IsActive",
+            "LabelLocation":"top",
+            "DataType": "CheckBox",
+            "DefaultValues": "Y",
+            "DisplayExpr": "isActive",
+            "ValueExpr": "isActive",
+            "DataValues": "Y:IsActive",
+            "size":2,
+            "Validations": null,
+            "GetApi":""
+           }
+       ],
+          "ApiList":[{
+            "SaveApi":"Branches/SaveBranches",
+            "DeleteApi":""
+         }
+        ]
+    }

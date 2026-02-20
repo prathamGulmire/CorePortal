@@ -1,0 +1,41 @@
+{
+    "data": [
+        
+          {
+          "dataField" : "HeadName",
+          "caption" : "Head Name",
+          "width" :  "200",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+            "dataField" : "Headtype",
+            "caption" : "Head Type",
+            "width" :  "80",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left" 
+          },
+          {
+            "dataField" : "HeadCode",
+            "caption" : "Head Code",
+            "width" :  "80",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left" 
+          }
+        ],
+        "GetApi":["ACHeadInfo/GetACHeadInfoList"],
+        "ViewApi":"ACHeadInfo/GetACHeadInfoListByID",
+        "keyExpr":"HeadInfoID",
+        "summaryConfig" : {
+            "totalItems": [
+             {
+                "column": "branch",
+                "summaryType": "count"
+             }
+            ]
+         }
+    }
+    

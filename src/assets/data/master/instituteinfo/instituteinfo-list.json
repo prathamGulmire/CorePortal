@@ -1,0 +1,51 @@
+{
+    "data": [
+        
+          {
+          "dataField" : "InstituteName",
+          "caption" : "Institute Name",
+          "width" :  "200",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+          "dataField" : "City",
+          "caption" : "City",
+          "width" :  "80",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          }
+          ,
+          {
+          "dataField" : "PANNo",
+          "caption" : "PAN NO.",
+          "width" :  "80",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          }
+          ,
+          {
+          "dataField" : "GSTNO",
+          "caption" : "GST NO.",
+          "width" :  "80",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          }
+        ],
+        "GetApi":["ACInstituteInfo/GetACInstituteInfoListByID"],
+        "ViewApi":"ACInstituteInfo/GetACInstituteInfoListByID",
+        "keyExpr":"InstituteInfoID",
+        "summaryConfig" : {
+            "totalItems": [
+             {
+                "column": "branch",
+                "summaryType": "count"
+             }
+            ]
+         }
+    }
+    

@@ -1,0 +1,41 @@
+{
+    "data": [
+        {
+            "LabelName": "Role Name",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "DefaultValues": null,
+            "DisplayExpr": "Name",
+            "ValueExpr": "rolename",
+            "DataValues": null,
+            "Validations": null,
+            "GetApi":""
+          },
+          {
+            "LabelName": "Parent Role",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "DefaultValues": null,
+            "DisplayExpr": "Name",
+            "ValueExpr": "parentRole",
+            "DataValues": null,
+            "Validations": null,
+            "GetApi":""
+          },
+          {
+            "LabelName": "Level Sequence",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "DefaultValues": null,
+            "DisplayExpr": "Number",
+            "ValueExpr": "number",
+            "DataValues": null,
+            "Validations": null,
+            "GetApi":""
+          }
+    ],
+    "ApiList":[{
+      "SaveApi":"https://zylemsocietytea.com/ATPLProclaimAPI/api/user/AddUser",
+      "DeleteApi":""
+   }]
+}

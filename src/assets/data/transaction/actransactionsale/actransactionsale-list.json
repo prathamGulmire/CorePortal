@@ -1,0 +1,49 @@
+{
+    "data": [
+        
+          {
+          "dataField" : "TransactionVoucherNo",
+          "caption" : "Bill No.",
+          "width" :  "100",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+            "dataField" : "TransactionDateDesc",
+            "caption" : "Bill Date",
+            "width" :  "100",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left" 
+          },  
+          {
+            "dataField" : "TransactionDrAmount",
+            "caption" : "Amount",
+            "width" :  "100",
+            "dataType": "number",
+            "fixed":"true",
+            "fixedPosition":"right" 
+          }, 
+          {
+            "dataField" : "TransactionDescription",
+            "caption" : "Narration",
+            "width" :  "300",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left" 
+          }
+        ],
+        "GetApi":["ACTranPurc/GetACTranSaleListByDate"],
+        "ViewApi":"ACTranPurc/GetACTranSaleListByBillNo",
+        "keyExpr":"TransactionSaleID",
+        "summaryConfig" : {
+            "totalItems": [
+             {
+                "column": "branch",
+                "summaryType": "count"
+             }
+            ]
+         }
+    }
+    

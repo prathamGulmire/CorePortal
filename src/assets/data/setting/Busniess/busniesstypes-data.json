@@ -1,0 +1,13 @@
+{
+    "data":[
+        {
+            "companyID": 0,
+            "businessTypeID": 0,
+            "businessType": "string",
+            "isActive": "Y",
+            "userName": "string",
+            "status": "string"
+          }
+       
+    ]
+}

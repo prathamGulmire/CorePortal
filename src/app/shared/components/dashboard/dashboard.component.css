@@ -1,0 +1,299 @@
+/* input.ng-invalid.ng-touched {
+    border: 1px solid red;
+  }
+  ::ng-deep #small-indicator, #medium-indicator, #large-indicator {
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+ */
+
+
+
+ /* @import "../../../../themes/generated/variables.base.scss"; */
+ .login-header {
+    text-align: center;
+    margin-bottom: 40px;
+    font-weight: bold;
+    font-size: 30px;
+    margin: 0;
+  }
+  .link_tag{
+    color: #FF5722;
+    cursor: pointer;
+  }
+  ::ng-deep .dx-card{
+    width: 100% !important;
+  }
+    
+  /* @import "../../../../themes/generated/variables.base.scss"; */
+  :host ::ng-deep .dx-texteditor.dx-editor-underlined {
+    border:1px solid #ddd !important;
+  }
+  :host ::ng-deep .dx-texteditor.dx-editor-underlined .dx-texteditor-input{
+    padding:4px 5px 6px !important;
+    font-family: "poppins";
+      font-size: 1.0rem !important;
+  }
+  :host ::ng-deep .dx-placeholder{
+      padding: 4px 5px 6px !important;
+      font-size: 13px;
+  }
+  ::ng-deep .caption {
+    font-size: 18px;
+    font-weight: 500;
+  }
+  
+   ::ng-deep.center {
+    margin-top: 23px;
+    height: 50%;
+    text-align: left;
+  }
+  
+  :host ::ng-deep .dx-state-hover
+  {
+    background-color: none !important;
+  }
+  ::ng-deep .dx-card{
+    width: 100% !important;
+    margin-left: 0% !important;
+    padding: 0px;
+  }
+  .capbox {
+  /* 	//background-color: #92D433;
+      //border: #B3E272 0px solid; */
+      border-width: 0px 0px 0px 0px;
+      display: inline-block;
+      *display: inline; zoom: 1; /* FOR IE7-8 */
+      padding: 2px 10px 8px 8px;
+      }
+  
+  .capbox-inner {
+      font: bold 11px arial, sans-serif;
+      color: #000000;
+      padding-top: 10px;
+      border-radius: 4px;
+      margin-left: 10px;
+      }
+  
+  #CaptchaDiv {
+      font: bold 16px verdana, arial, sans-serif;
+      font-style: italic;
+      color: black;
+      background-color: #d6d3d3;
+      border: #141514 0px solid;
+      padding: 4px;
+      border-radius: 4px;
+      margin-left: 9px;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+      text-align: center;
+      }
+  
+  /* #CaptchaInput { 	font: bold 30px verdana, arial, sans-serif; margin: 1px 0px 1px 6px; width: 155px;height: 20px; }
+   */
+  .captchabtn{
+    
+      margin-top: 5px;
+  
+  }
+  .captchabtn1{
+    
+      margin-top: 35px;
+  
+  }
+  .f-right {
+      float: right;
+  }
+  
+  .login-container {
+      max-width: 1140px;
+      width: 100%;
+      padding-top: 25px;
+      height: calc(100vh - 61px);
+  }
+  .topbar_row_section {
+      min-height: 75px;
+      border-bottom: 2px solid #026670;
+      padding-top: 6px;
+      padding-bottom: 5px;
+      width: 100%;
+  }
+  
+  .logo-with-name img {
+      width: 50px;
+  }
+  
+  .container{width:100% !important;}
+  
+  header {
+      background-color: white;
+  }
+  
+  .login-container h5 {
+      font-weight: 700;
+      font-style: 20px;
+  }
+  
+  .login-container .form-control {
+      font-family: inherit !important;
+      height: 34px !important;
+      border-color: #d8d8d8 !important;
+      padding: .55rem 1.15rem !important;
+      border-radius: 0;
+      border: 1px solid #ced4da;
+  }
+  
+  .login-container .form-group {
+      margin-bottom: 15px !important;
+  }
+  
+  .loginPage::before {
+      content: "";
+      display: block;
+      position: absolute;
+      z-index: -1;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+      background: -webkit-linear-gradient(left, rgb(162 91 255 / 93%), rgb(122 143 243 / 99%));
+  }
+  
+  .university-name {
+      display: inline-block;
+      font-size: 26px;
+      vertical-align: middle;
+      margin-left: 5px;
+      font-family: Calibri;
+      font-weight: 500;
+  }
+  
+  .login-form-2 {
+      padding: 40px 120px 30px 120px;
+      background: #ffffffd9;
+      box-shadow: 0 5px 8px 0 rgba(0, 0, 0, 0.2), 0 9px 26px 0 rgba(0, 0, 0, 0.19);
+  }
+  
+      .login-form-2 h3 {
+          text-align: center;
+          margin-bottom: 12%;
+          color: #000000;
+      }
+  
+  .login-logo {
+      position: relative;
+      margin-left: -41.5%;
+  }
+  
+      .login-logo img {
+          position: absolute;
+          width: 20%;
+          margin-top: 19%;
+          padding: 5%;
+      }
+  
+  .login-container {
+      max-width: 1140px;
+      width: 100%;
+      padding-top: 25px;
+      height: calc(100vh - 61px);
+  }
+  
+  
+      .login-container .row {
+          display: -webkit-box;
+          display: -ms-flexbox;
+          display: flex;
+          -ms-flex-wrap: wrap;
+          flex-wrap: wrap;
+          margin-right: -15px;
+          margin-left: -15px;
+      }
+  
+      .public-footer {
+          background-color: #ffffff;
+          padding: 8px;
+          font-size: .9rem;
+          font-weight: 400;
+          color: #a9a9aa;
+          position: fixed;
+          bottom: 0;
+          width: 100%;
+          text-align: center;
+          z-index: 1;
+          font-size: 12px;
+          box-shadow: 1px 0px 20px rgba(0,0,0,0.08);
+      }
+  
+      .column1 {
+          float: left;
+          height: 500px;
+          margin-left: 50px;
+      }
+      .color1 {
+          background-color: white;
+          background-size: cover;
+          min-height: 400px;
+          width: 40%;
+      }
+      .imglogin {
+          width: 100px;
+          height: 30px;
+          float: left;
+          margin-top: 30px;
+          margin-left: 45px;
+      }
+      img.imgadmi{
+          width: 80%;
+          height: 70%;
+          margin: 40px 10px 100px 45px;
+          box-shadow: 0 4px 8px 0 rgba(134, 108, 241, 0.56), 0 6px 20px 0 rgba(93, 90, 239, 0.47);
+      }
+  
+    
+      .txtspace {
+          border: 1px solid #8510d8;
+      }
+      .btncapt {
+          padding: 3.5px;
+          margin-top: -4px;
+          width: 60%;
+          cursor: pointer;
+          border: 1px ridge #6e08bb;
+      }
+      .btnlogin {
+          width: 300px;
+          background-color: #945dec;
+          padding: 8px;
+      }
+  
+  
+  
+      .cssmarquee[_ngcontent-c3] {
+          /* //color: #1dff2f!important; */
+          color:white!important;
+          margin: 0;
+          font-size: 15px;
+          font-weight: 500;
+      }
+      
+      a.amarqu {
+          color: yellow;
+          /* background-color: #f7f729; */
+          font-size: 16px;
+      }
+      
+      a.amarque {
+          color: #fbfffb!important;
+          font-size: 16px;
+      }
+      a.enrolmentform {
+          color: blue;
+          font-size: 12px;
+          margin-bottom: 5px !important;
+      }
+  

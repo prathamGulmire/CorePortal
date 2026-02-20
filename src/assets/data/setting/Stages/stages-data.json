@@ -1,0 +1,12 @@
+{
+    "data":[
+        {
+            "companyID": 0,
+            "stageID": 0,
+            "stage": "string",
+            "isActive": "y",
+            "userName": "string",
+            "status": "string"
+        }
+    ]
+}

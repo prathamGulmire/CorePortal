@@ -1,0 +1,16 @@
+{
+    "data":[
+        {
+            "id":1,
+            "rolename":"Admin",
+            "parentRole":"Admin",
+            "number":1
+         },
+         {
+            "id":2,
+            "rolename":"Examiner",
+            "parentRole":"Examiner",
+            "number":2
+         } 
+    ]
+}

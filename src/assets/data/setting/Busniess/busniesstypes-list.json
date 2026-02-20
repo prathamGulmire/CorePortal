@@ -1,0 +1,39 @@
+{
+    "data": [
+      
+          {
+            "dataField" : "businessType",
+            "caption" : "BusinessTypes",
+            "width" :  "500",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left" 
+          },
+          { 
+            "dataField" : "userName",
+            "caption" : "UserName",
+            "width" :  "500",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left" 
+            },
+            {
+              "dataField" : "status",
+              "caption" : "Status",
+              "width" :  "200",
+              "dataType": "bit",
+              "allowFixing":"false" 
+            }
+    ],
+    "GetApi":"BusinessTypes/GetBusniessTypeList",
+    "keyExpr":"companyID",
+    "summaryConfig" : {
+        "totalItems": [
+          {
+            "column": "BusinessTypesID",
+            "summaryType": "count"
+         }
+        ]
+     }
+   
+  }

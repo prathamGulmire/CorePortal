@@ -1,0 +1,40 @@
+{
+  "data": [
+    {
+      "LabelName": "From Date",
+      "LabelLocation": "top",
+      "DataType": "Date",
+      "size": "3",
+      "DefaultValues": null,
+      "DisplayExpr": "FromDate",
+      "ValueExpr": "FromDate",
+      "DataValues": null,
+      "Validations": [
+        {
+          "ValidationName": "required",
+          "ValidationPattern": false,
+          "ValidationMessage": "From Date is required"
+        }
+      ],
+      "GetApi": ""
+    },
+    {
+      "LabelName": "To Date",
+      "LabelLocation": "top",
+      "DataType": "Date",
+      "size": "3",
+      "DefaultValues": null,
+      "DisplayExpr": "ToDate",
+      "ValueExpr": "ToDate",
+      "DataValues": null,
+      "Validations": [
+        {
+          "ValidationName": "required",
+          "ValidationPattern": false,
+          "ValidationMessage": "To Date is required"
+        }
+      ],
+      "GetApi": ""
+    }
+  ]
+}

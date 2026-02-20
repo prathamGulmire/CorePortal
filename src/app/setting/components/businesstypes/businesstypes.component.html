@@ -1,0 +1,37 @@
+<div class="ibox" >
+    <div class="ibox-title myibox_title">
+        <h2>BusniessTypes</h2>
+        <list-button (open)="openWindow([])"  [coloumshow]="false"
+      (ExcelExport)="exportAsExcelFile()" (PdfExport)="exportAsPDF()"
+      [excelDisable]="excelDisable" [pdfDisable]="pdfDisable"
+      (openColumnWindow)="openModal()" ></list-button>
+  
+    </div>
+  <!--Grid on the list page -->
+  <div class="ibox-content myibox_content">
+    <div class="row">
+        <div class="col-lg-12">
+          <div class="GridScroll" *ngIf="tableshow || errorapi">
+            <dx-data-grid
+              id="gridContainer"
+              [dataSource]="source"
+              [keyExpr]="keyExpr"
+              [columns]="cols"
+              [showBorders]="true"
+              [summary]="summaryConfig"
+              [hoverStateEnabled]="true"
+              [focusedRowEnabled]="true"
+              (onRowClick)="selectionChangedHandler($event)">
+              <dxo-filter-row [visible]="true"></dxo-filter-row>
+              <dxo-column-fixing [enabled]="true"></dxo-column-fixing>
+              <dxo-selection mode="single"></dxo-selection>
+            </dx-data-grid>
+                      
+            </div>
+        </div>
+     </div>
+  </div>
+  </div>
+  <app-api-errorhandle *ngIf="apiErrShow" [errmsg]="apiErr"></app-api-errorhandle>
+  <app-column-creation *ngIf="showColoumnWindow" [showColoumnWindow]="showColoumnWindow" 
+[cols]="cols" (Add)=Add($event) (Hide)=hideModal($event)></app-column-creation>

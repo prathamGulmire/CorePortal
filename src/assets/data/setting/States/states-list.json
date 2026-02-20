@@ -1,0 +1,41 @@
+{
+    "data": [
+              {
+              "dataField" : "state",
+              "caption" : "State",
+              "width" :  "500",
+              "dataType": "string",
+              "fixed":"true",
+              "fixedPosition":"left" 
+              },
+              {
+              "dataField" : "country",
+              "caption" : "Country",
+              "width" :  "500",
+              "dataType": "string",
+              "fixed":"true",
+              "fixedPosition":"left" 
+              },
+              
+              {
+              "dataField" : "status",
+              "caption" : "Status",
+              "width" :  "200",
+              "dataType": "bit",
+              "allowFixing":"false",
+              "fixed":"true",
+              "fixedPosition":"left" 
+             }
+    ],
+    "GetApi":"States/GetStatesList",
+    "keyExpr":"companyID",
+    "summaryConfig" : {
+        "totalItems": [
+          {
+            "column": "State",
+            "summaryType": "count"
+         }
+        ]
+     }
+   
+  }

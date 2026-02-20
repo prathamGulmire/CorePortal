@@ -1,0 +1,139 @@
+<div class="iums-theme">
+
+    <!-- HEADER -->
+    <header>
+        <div class="row topbar_row_section">
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-md-8">
+                        <div class="logo-with-name">
+                            <!-- <img [src]="UniversityImgPath" alt=""> -->
+                            <img src="../../../../assets/img/logo.png" alt="">
+                            <span class="university-name">{{ UniversityName }}</span>
+                        </div>
+
+                        <div>
+                            <span class="clgname">User : {{ userName }}</span>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT SIDE -->
+                    <div class="col-md-4 f-right">
+                        <div class="row">
+
+                            <!-- LANGUAGE ICON -->
+                            <div class="dropdown f-right top-icon-wrap">
+                                <button class="btn btn-secondary dropdown-toggle top-nav-icon" type="button">
+                                    <i class="fa fa-globe"></i>
+                                </button>
+                                <div class="dropdown-menu m-dropdown__inner language-tab">
+                                    <div class="m-dropdown__body"></div>
+                                </div>
+                            </div>
+
+                            <!-- USER DROPDOWN -->
+                            <div class="dropdown f-right top-icon-wrap" [class.open]="isOpen">
+                                <button class="btn btn-secondary dropdown-toggle top-nav-icon" (click)="isOpen = !isOpen" type="button">
+                                    <i class="fa fa-user"></i>
+                                </button>
+
+                                <div class="dropdown-menu m-dropdown__inner">
+                                    <div class="m-dropdown__header m--align-center">
+                                        <div class="m-card-user m-card-user--skin-dark">
+
+                                            <div class="m-card-user__pic">
+                                                <span>
+                                                    <img [src]="UserPhoto" id="UserPhoto"
+                                                        class="grid_icon_topbar m-header-profile-tab imagerounded">
+                                                </span>
+                                            </div>
+
+                                            <div class="m-card-user__details">
+                                                <span class="m-card-user__name m--font-weight-500">
+                                                    {{ userName }}
+                                                </span>
+                                            </div>
+
+                                        </div>
+                                    </div>
+
+                                    <div class="m-dropdown__body">
+                                        <div class="m-dropdown__content">
+
+                                            <ul class="m-nav m-nav--skin-light">
+
+                                                <li class="m-nav__item">
+                                                    <a (click)="MyProfile()" class="m-nav__link">
+                                                        <i class="fa fa-desktop cm-list-icon"></i>
+                                                        <span class="m-nav__link-text">
+                                                            {{ LanguageLabel.MyProfile[0].name }}
+                                                        </span>
+                                                    </a>
+                                                </li>
+
+                                                <li class="m-nav__item">
+                                                    <a (click)="ChangePassword()" class="m-nav__link">
+                                                        <i class="fa fa-desktop cm-list-icon"></i>
+                                                        <span class="m-nav__link-text">
+                                                            {{ LanguageLabel.ChangePassword[0].name }}
+                                                        </span>
+                                                    </a>
+                                                </li>
+
+                                                <li class="m-nav__item">
+                                                    <a (click)="logOut()"
+                                                        class="btn m-btn--pill btn-secondary m-btn m-btn--custom m-btn--label-brand m-btn--bolder">
+                                                        {{ LanguageLabel.Logout[0].name }}
+                                                    </a>
+                                                </li>
+
+                                            </ul>
+
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MODULE GRID -->
+    <div class="container" style="height:600px; overflow:auto; text-align:justify; padding:20px;">
+
+        <div class="row">
+            <div class="col-md-12 col-xs-12">
+                <div class="cm-centertabs">
+
+                    <div *ngFor="let item of modulesList">
+                        <a (click)="OpenModule(item.ModuleRouteName, item.SysModID)">
+                            <div [ngClass]="item.ModuleImageClass">
+                                <p class="left">{{ item.SysModName }}</p>
+                            </div>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- FOOT MESSAGE -->
+    <div class="row">
+        <div class="col-md-12 text-center" style="color:red;font-weight:bold;padding:30px 0 0 0;">
+        </div>
+    </div>
+
+    <!-- MODAL (convert later to Angular modal component if needed) -->
+    <app-alert-modal *ngIf="showmodal" [title]="alertTitle" [type]="alertType" [message]="alertmsg"
+        [forconfirm]="forconfirm" (ok)="okclick()" (yes)="yesclick()" (no)="noclick()">
+    </app-alert-modal>
+
+</div>

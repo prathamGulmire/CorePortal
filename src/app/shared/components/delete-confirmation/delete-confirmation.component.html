@@ -1,0 +1,15 @@
+<dx-popup
+        [width]="100"
+        [height]="100"
+        [(visible)]="showModal"
+        [showCloseButton]="false"
+        title="Delete Confirmation"
+        [dragEnabled]="true"
+        [closeOnOutsideClick]="false">
+        <div *dxTemplate="let data of 'content'">
+          <h4>Do you want to delete Record ?</h4> 
+          <div class="modal-footer">
+            <button type="button" class="btn btn-primary mybtn" (click) = "NoClick()">No</button> 
+            <button type="button" class="btn btn-danger" (click) = "YesClick()">Yes</button>             </div>
+          </div>
+    </dx-popup>

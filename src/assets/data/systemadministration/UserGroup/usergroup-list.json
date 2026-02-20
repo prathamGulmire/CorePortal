@@ -1,0 +1,28 @@
+{
+    "data": [
+    
+         
+          { 
+            "dataField" : "userGroup",
+            "caption" : "User Group",
+            "width" :  "500",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left" 
+          },
+          {
+            "dataField" : "status",
+            "caption" : "Status",
+            "width" :  "300",
+            "dataType": "bit",
+            "allowFixing":"false" 
+          }
+         
+        ],
+        "GetApi":["./assets/data/systemadministration/UserGroup/usergroup-data.json"],
+        "keyExpr":"userGroupID",
+        "summaryConfig" : {
+          "totalItems": [
+          ]
+       }
+      }

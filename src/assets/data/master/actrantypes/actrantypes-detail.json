@@ -1,0 +1,45 @@
+{
+    "data": [
+          
+          {
+            "LabelName": "Transcation Type",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"10",
+            "DefaultValues": null,
+            "DisplayExpr": "TransactionType",
+            "ValueExpr": "TransactionType",
+            "DataValues": null,
+            "maxLength":"100",
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Transcation Type is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Transcation Type Code",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"10",
+            "DefaultValues": null,
+            "DisplayExpr": "TransactionTypeCode",
+            "ValueExpr": "TransactionTypeCode",
+            "DataValues": null,
+            "maxLength":"2",
+            "Validations": [
+               
+            ],
+            "GetApi":""
+          }
+       ],
+          "ApiList":[{
+            "SaveApi":"ACTransactionTypes/PostInsertACTransactionTypes",
+            "UpdateApi":"ACTransactionTypes/PostACTransactionTypes",
+            "DeleteApi":"ACTransactionTypes/PostDeleteACTransactionTypes"
+         }
+        ]
+    }

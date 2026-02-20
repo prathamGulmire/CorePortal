@@ -1,0 +1,25 @@
+<dx-popup [showTitle]="true" title="Add Column" [showCloseButton]="true" 
+[(visible)]="showColoumnWindow" shading="false" focusStateEnabled="false"
+(onHiding)="hideModal($event)"  [maxHeight]="600" [minHeight]="400" 
+[width]="600" >
+         <div *dxTemplate="let data of 'content'">
+          <form (submit)="AddCol()"  method="POST" enctype="multipart/form-data">
+            <div class="row">
+                <div class="col-md-6" *ngFor="let field of fields">
+                     <div [ngSwitch]="field.DataType">
+                       <app-autocomplete [field]=field [group]="Form" *ngSwitchCase="'Autocomplete'"></app-autocomplete>
+                       <app-select [field]=field [group]="Form" *ngSwitchCase="'Dropdown'"></app-select>
+                       <app-multiselect [field]=field [group]="Form" *ngSwitchCase="'MultiselectDropdown'"></app-multiselect>
+                       <app-input [field]="field" [group]="Form" *ngSwitchCase="'Textbox'"></app-input>
+                       <app-date [field]="field" [group]="Form" *ngSwitchCase="'Date'"></app-date>
+                       <app-checkbox [field]="field" [group]="Form" *ngSwitchCase="'CheckBox'"></app-checkbox>
+                     </div>
+                   </div>
+            </div>
+            <hr>
+            <div class="text-right">
+                <button type="submit" class="btn btn-success" >Add</button>
+              </div>
+   </form>         </div>
+     </dx-popup>
+

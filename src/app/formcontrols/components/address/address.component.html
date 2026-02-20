@@ -1,0 +1,45 @@
+<div class="dx-field" [formGroup]="group">
+  <div class="dx-field-label" 
+  [ngClass]="{'my-label-class': field.LabelName === '',
+  'mylabeltop':field.LabelLocation==='top', 
+  'mylabelleft':field.LabelLocation==='left'}">{{field.LabelName}}<span *ngIf="IsRequired" style="color:red">*</span></div>
+  <div class=" dx-field-value" [style.width]="field.LabelLocation==='top' ? '100%' : '60%' "
+  [ngClass]="{'myvaluetop':field.LabelLocation==='top', 
+  'myvalueleft':field.LabelLocation==='left'}">
+    
+<div class="ibox-content">
+            <form    (submit)="onSubmit($event)"  method="POST" enctype="multipart/form-data">
+           <div class="row">
+                         <div class="col-md-{{field.size}}" *ngFor="let field of fields">
+                              <div [ngSwitch]="field.DataType">
+                                <app-autocomplete [field]=field [group]="Forms" *ngSwitchCase="'Autocomplete'"></app-autocomplete>
+                                <app-select [field]=field [group]="Forms" *ngSwitchCase="'Dropdown'" ></app-select>
+                                <app-multiselect [field]=field [group]="Forms" *ngSwitchCase="'MultiselectDropdown'" ></app-multiselect>
+                                <app-input [field]="field" [group]="Forms" *ngSwitchCase="'Textbox'"></app-input>
+                                <app-date [field]="field" [group]="Forms" *ngSwitchCase="'Date'"></app-date>
+                                <app-checkbox [field]="field" [group]="Forms" *ngSwitchCase="'CheckBox'"></app-checkbox>
+                                <app-textarea [field]="field" [group]="Forms" *ngSwitchCase="'Textarea'"></app-textarea>
+                              </div>
+                            </div>
+                          
+                           <!--   <div class="col-md-12">
+                              <app-table [MainTableColumnList]="MainTableColumnList" 
+                              [MainTableData]="MainTableData" [IsEdit]=true></app-table>
+                            </div> -->
+                     </div>
+            </form>
+   </div>
+  </div>
+  <ng-container *ngFor="let validation of field.Validations;">
+  <span class="help-block " 
+  [ngClass]="{'dx-field-value':IsLocation}"
+  *ngIf="group.get(field.ValueExpr).hasError(validation.name)  && group.get(field.ValueExpr).touched ">{{validation.message}}</span>
+ </ng-container>  
+</div>
+
+ 
+ 
+ 
+
+  
+       

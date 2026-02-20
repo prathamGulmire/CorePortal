@@ -1,0 +1,32 @@
+{
+    "data": [
+     
+        {
+          "dataField" : "stage",
+          "caption" : "Stage",
+          "width" :  "700",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          
+          {
+            "dataField" : "status",
+            "caption" : "Status",
+            "width" :  "500",
+            "dataType": "bit",
+            "allowFixing":"false" 
+          }
+    ],
+    "GetApi":"Stages/GetStagesList",
+    "keyExpr":"companyID",
+    "summaryConfig" : {
+        "totalItems": [
+          {
+            "column": "Stage",
+            "summaryType": "count"
+         }
+        ]
+     }
+   
+  }

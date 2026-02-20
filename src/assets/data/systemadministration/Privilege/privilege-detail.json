@@ -1,0 +1,10 @@
+{
+  "data": [],
+  "ApiList":[{
+    "GetApi":"./assets/data/systemadministration/Privilege/privilege-data.json",
+    "keyExpr":"programID",
+    "SaveApi":"UserPrivileges/SaveUserPrivileges",
+    "DeleteApi":""
+ }
+]
+}

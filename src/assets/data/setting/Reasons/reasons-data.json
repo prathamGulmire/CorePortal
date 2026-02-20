@@ -1,0 +1,12 @@
+{
+    "data":[
+        {
+            "companyID": 0,
+            "reasonID": 0,
+            "reasonsname": "string",
+            "isActive": "string",
+            "userName": "string",
+            "status": "string"
+        }
+    ]
+}

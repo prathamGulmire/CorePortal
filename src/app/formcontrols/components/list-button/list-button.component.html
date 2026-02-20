@@ -1,0 +1,26 @@
+ <div class="ibox-tools">
+      <div class="btn-group">
+
+        <button *ngIf="FilterShow"  class="btn btn-md btn-primary m-t-n-xs mybtn" 
+        (click)="openFilterWindow()" type="button" data-toggle="tooltip" data-placement="bottom" title="Apply Filter"><i class="fa fa-filter"></i></button>
+        <button *ngIf="AddNewDropdown" data-toggle="dropdown" class="btn btn-md btn-info dropdown-toggle m-t-n-xs mybtn ">
+           <span data-toggle="tooltip" data-placement="bottom" title="Add New">
+            <i class="fa fa-plus" ></i>
+           </span> 
+        </button>
+        <ul class="dropdown-menu" >
+        <li *ngFor="let item of dropdownSource"><a class="dropdown-item" (click)="OnItemClick(item.name)">{{item.name}}</a></li>
+        </ul>        
+
+        <button *ngIf="AddNew" class="btn btn-md btn-info  m-t-n-xs mybtn" type="button" (click)="openWindow()" data-toggle="tooltip" data-placement="bottom" title="Add New"><i class="fa fa-plus"></i></button>
+        <button *ngIf="ExportExcel" class="btn btn-md btn-success m-t-n-xs mybtn" type="button"  data-toggle="tooltip" data-placement="bottom" title="Export to Excel" (click)="exportAsExcelFile()" [disabled]="excelDisable"><i class="fa fa-file-excel-o"></i></button>
+        <button *ngIf="ExportPdf" class="btn btn-md btn-primary m-t-n-xs mybtn" type="button" data-toggle="tooltip" data-placement="bottom" title="Export to PDF" (click)="exportAsPDF()" [disabled]="pdfDisable"><i class="fa fa-file-pdf-o"></i></button>
+        <button *ngIf="false" class="btn btn-success m-t-n-xs" type="button" 
+        (click)="openModal1()" data-toggle="tooltip" data-placement="bottom" 
+        title="Add Column" [disabled]="false">
+        <i class="fa fa-plus"></i></button>
+        <button class="btn btn-md btn-success m-t-n-xs " type="button" (click)="closeWindowList()">
+         <i class="fa fa-times"></i>
+        </button>
+        </div>
+  </div>

@@ -1,0 +1,13 @@
+{
+    "data":[
+        {
+            "companyID": 1,
+            "channelID": 1,
+            "channel": "string",
+            "isActive": "Y",
+            "userName": "string",
+            "status": "string"
+        }
+        
+    ]
+}

@@ -1,0 +1,40 @@
+{
+    "data": [
+    
+        { 
+            "dataField" : "rolename",
+            "caption" : "Role Name",
+            "width" :  "300",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left" 
+          },
+          {
+            "dataField" : "parentRole",
+            "caption" : "Parent Role",
+            "width" :  "100",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left" 
+          },
+          {
+            "dataField" : "number",
+            "caption" : "Level Sequence",
+            "width" :  "100",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left" 
+          }
+        ],
+        "GetApi":["./../assets/data/systemadministration/User-Role/user-role-data.json"],
+        "keyExpr":"id",
+        "summaryConfig" : {
+          "totalItems": [
+            {
+              "column": "RoleName",
+              "summaryType": "count"
+           }
+           
+          ]
+       }
+      }

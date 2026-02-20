@@ -1,0 +1,70 @@
+{
+    "data": [
+          
+          {
+            "LabelName": "Group Name",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"10",
+            "DefaultValues": null,
+            "DisplayExpr": "GroupName",
+            "ValueExpr": "GroupName",
+            "DataValues": null,
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Group name is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Group Type",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "size":"6",
+            "DefaultValues": [
+                {"GroupFlag":"A","GroupType":"Asset"},
+                {"GroupFlag":"L","GroupType":"Liabilities"},
+                {"GroupFlag":"E","GroupType":"Expenditure"},
+                {"GroupFlag":"I","GroupType":"Income"}
+            ],
+            "DisplayExpr": "GroupType",
+            "ValueExpr": "GroupFlag",
+            "DataValues": null,
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Group Type is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Sub Level Applicable",
+            "LabelLocation":"top",
+            "DataType": "CheckBox",
+            "DefaultValues":"Y:true",
+            "DisplayExpr": "NextLevelApplicable",
+            "ValueExpr": "NextLevelApplicable",
+            "DataValues": "Y:true|N:false",
+            "size":3,
+            "Validations": [
+              {
+                  "ValidationName":"required",
+                  "ValidationPattern":false,
+                  "ValidationMessage":"Is Sub Level Required"
+              }
+            ],
+            "GetApi":""
+          }  
+       ],
+          "ApiList":[{
+            "SaveApi":"ACGroupInfo/PostInsertACGroupInfoNew",
+            "UpdateApi":"ACGroupInfo/PostACGroupInfo",
+            "DeleteApi":"ACGroupInfo/PostDeleteACGroupInfo"
+         }
+        ]
+    }

@@ -1,0 +1,41 @@
+
+<div class="ibox ">
+    <div class="ibox-title myibox_title">
+        <h2 style="margin-top: 2px;">AcitivityTypes</h2>
+        <form-button (Save)="onSubmit($event)" (Delete)="ShowDelConfrimation()"
+        (Close)="close()" ></form-button> 
+    </div>
+  
+   <div class="ibox-content myibox_content">
+            <form    (submit)="onSubmit($event)"  method="POST" enctype="multipart/form-data">
+             
+              <div class="row">
+                         <div class="col-md-6" *ngFor="let field of fields">
+                              <div [ngSwitch]="field.DataType">
+                                <app-autocomplete [field]=field [group]="AcitivityForms" *ngSwitchCase="'Autocomplete'"></app-autocomplete>
+                                <app-select [field]=field [group]="AcitivityForms" *ngSwitchCase="'Dropdown'" (event)="SelectionChange($event)"></app-select>
+                                <app-multiselect [field]=field [group]="AcitivityForms" *ngSwitchCase="'MultiselectDropdown'" (event)="SelectionChange($event)"></app-multiselect>
+                                <app-input [field]="field" [group]="AcitivityForms" *ngSwitchCase="'Textbox'"></app-input>
+                                <app-date [field]="field" [group]="AcitivityForms" *ngSwitchCase="'Date'"></app-date>
+                                <app-checkbox [field]="field" [group]="AcitivityForms" *ngSwitchCase="'CheckBox'"></app-checkbox>
+                              </div>
+                            </div>
+                          
+                           <!--   <div class="col-md-12">
+                              <app-table [MainTableColumnList]="MainTableColumnList" 
+                              [MainTableData]="MainTableData" [IsEdit]=true></app-table>
+                            </div> -->
+                     </div>
+            </form>
+   </div>
+</div>
+<app-api-errorhandle *ngIf="apiErrShow" [errmsg]="apiErr"></app-api-errorhandle>
+<app-notification *ngIf="msg" [msg]="msg" (close)="onHandleNotification()"></app-notification>
+<app-delete-confirmation  *ngIf="deleteshow" (No)="NoClick()" (Yes)="YesClick()"></app-delete-confirmation>
+ 
+ 
+ 
+ 
+
+  
+       

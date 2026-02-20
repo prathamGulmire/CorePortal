@@ -1,0 +1,43 @@
+{
+    "data": [
+          {
+            "LabelName": "User Group",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "DefaultValues": null,
+            "DisplayExpr": "userGroup",
+            "ValueExpr": "userGroup",
+            "DataValues": null,
+            "Validations": [{
+                  "ValidationName":"required",
+                  "ValidationPattern":false,
+                  "ValidationMessage":"UserGroup is required"
+          } 
+          ],
+            "GetApi":""
+          },
+          {
+          "LabelName": "Is Active",
+          "LabelLocation":"top",
+          "DataType": "CheckBox",
+          "DefaultValues": ["Y"],
+          "DisplayExpr": "IsActive",
+          "ValueExpr": "IsActive",
+          "DataValues": "Y:IsActive",
+          "Validations": [
+            {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"status is required"
+            }
+          ],
+          "GetApi":""
+        }
+       
+    ],
+    "ApiList":[{
+        "SaveApi":"UserGroups/SaveUserGroups",
+        "DeleteApi":""
+     }
+    ]
+}

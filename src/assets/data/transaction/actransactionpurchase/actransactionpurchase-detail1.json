@@ -1,0 +1,48 @@
+{
+    "data": [
+          {
+            "LabelName": "Item",
+            "LabelLocation": "top",
+            "DataType": "Dropdown",
+            "DefaultValues": null,
+            "DisplayExpr": "ItemName",
+            "ValueExpr": "ItemD",
+            "size":6,
+            "DataValues": null,
+            "GetApi":""
+          },
+          {
+            "LabelName": "Quantity",
+            "LabelLocation": "top",
+            "size":"2",
+            "DataType": "NumberBox",
+            "DefaultValues": null,
+            "DisplayExpr": "Itemqtyin",
+            "ValueExpr": "Itemqtyin",
+            "DataValues": null,
+            "Validations": [],
+            "GetApi":"",
+            "Format": "#.00"
+          },
+          {
+            "LabelName": "Amount",
+            "LabelLocation": "top",
+            "size":"2",
+            "DataType": "NumberBox",
+            "DefaultValues": null,
+            "DisplayExpr": "ItemValue",
+            "ValueExpr": "ItemValue",
+            "Format": "#.00",
+            "DataValues": null,
+            "GetApi":"",
+            "maxLength":10
+          }
+       ],
+        "ApiList":[{
+            "SaveApi":"",
+            "UpdateApi":"",
+            "DeleteApi":""
+         }
+        ]
+        
+  }

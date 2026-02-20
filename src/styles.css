@@ -1,0 +1,92 @@
+/* You can add global styles to this file, and also import other style files */
+@import './assets/css/bootstrap.css';
+@import './assets/font-awesome/css/font-awesome.css';
+/*@import './assets/css/animate.css';  */
+/* @import './assets/css/style2.css';  */
+@import './assets/css/style1.css';
+@import './assets/css/plugins/dataTables/datatables.min.css';
+@import './assets/css/plugins/datapicker/datepicker3.css';
+@import './assets/css/plugins/awesome-bootstrap-checkbox/awesome-bootstrap-checkbox.css';
+@import './assets/css/plugins/select2/select2.min.css';
+@import './assets/css/plugins/select2/select2-bootstrap4.min.css';
+@import './assets/css/plugins/codemirror/codemirror.css';
+@import './assets/css/plugins/codemirror/ambiance.css';
+/* @import "../node_modules/bootstrap/dist/css/bootstrap.css"; */
+
+.myaddclass {
+  background-color: lightseagreen;
+  color: white;
+  height: 60px;
+}
+
+.mybtn {
+  margin-right: 10px;
+}
+
+.GridScroll {
+  overflow-x: auto;
+  overflow-y: auto;
+}
+
+.myibox_title {
+  background-color: lavender;
+  color: black;
+  height: 39px;
+  margin-top: -20px;
+  padding-left: 10px;
+}
+
+.myibox_content {
+  height: 75vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.help-block {
+  color: red;
+}
+
+.mylabeltop {
+  float: none;
+  width: 100%;
+
+}
+
+.mylabelleft {
+  text-overflow: unset;
+  word-break: break-word;
+  white-space: unset;
+}
+
+.myvalueleft {
+  padding: 8px 15px 9px 0;
+}
+
+.myvaluetop {
+  float: none;
+}
+
+.my-label-class {
+  margin-top: 20px;
+}
+
+.ibox-tools {
+  display: block;
+  float: none;
+  margin-top: 0;
+  position: absolute;
+  top: 88px;
+  right: 9px;
+  padding: 0;
+  text-align: right;
+}
+
+.dx-datagrid-rowsview .dx-select-checkboxes-hidden>tbody>tr>td>.dx-select-checkbox {
+  display: inline;
+}
+
+.app-drawer .dx-drawer-panel-content {
+  width: 200px !important;
+  background-color: white !important;
+  z-index: 1 !important;
+}

@@ -1,0 +1,130 @@
+{
+    "data": [
+          
+          {
+            "LabelName": "Head Name",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"8",
+            "DefaultValues": null,
+            "DisplayExpr": "HeadName",
+            "ValueExpr": "HeadName",
+            "DataValues": null,
+            "maxLength":"150",
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Head name is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Head Code",
+            "LabelLocation":"top",
+            "DataType": "Textbox",
+            "size":"3",
+            "DefaultValues": null,
+            "DisplayExpr": "HeadCode",
+            "ValueExpr": "HeadCode",
+            "DataValues": null,
+            "maxLength":"50",
+            "Validations": [
+                
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Account Group",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "size":"4",
+            "DefaultValues": null,
+            "DisplayExpr": "GroupName",
+            "ValueExpr": "GroupInfoID",
+            "DataValues": null,
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Account Group is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Account Receipt",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "size":"4",
+            "DefaultValues": null,
+            "DisplayExpr": "ReceiptPaymentName",
+            "ValueExpr": "ReceiptPaymentInfoID",
+            "DataValues": null,
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Account Receipt is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Direct/Indirect",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "size":"3",
+            "DefaultValues": [
+                {"DirectIndirectType":"D","DirectIndirectTypeDesc":"Direct"},
+                {"DirectIndirectType":"I","DirectIndirectTypeDesc":"Indirect"},
+                {"DirectIndirectType":"N","DirectIndirectTypeDesc":"Not applicable"}
+            ],
+            "DisplayExpr": "DirectIndirectTypeDesc",
+            "ValueExpr": "DirectIndirectType",
+            "DataValues": null,
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Direct/Indirect is required"
+                }
+            ],
+            "GetApi":""
+          },
+          {
+            "LabelName": "Account Head Type",
+            "LabelLocation":"top",
+            "DataType": "Dropdown",
+            "size":"4",
+            "DefaultValues": [
+                {"Headtype":"X","HeadtypeDesc":"Expenses"},
+                {"Headtype":"A","HeadtypeDesc":"Assets"},
+                {"Headtype":"B","HeadtypeDesc":"Banks"},
+                {"Headtype":"C","HeadtypeDesc":"Cash"},
+                {"Headtype":"P","HeadtypeDesc":"Purchase"},
+                {"Headtype":"S","HeadtypeDesc":"Sale"},
+                {"Headtype":"E","HeadtypeDesc":"Employee"},
+                {"Headtype":"D","HeadtypeDesc":"Student"}
+            ],
+            "DisplayExpr": "HeadtypeDesc",
+            "ValueExpr": "Headtype",
+            "DataValues": null,
+            "Validations": [
+                {
+                "ValidationName":"required",
+                "ValidationPattern":false,
+                "ValidationMessage":"Direct/Indirect is required"
+                }
+            ],
+            "GetApi":""
+          }
+       ],
+          "ApiList":[{
+            "SaveApi":"ACHeadInfo/PostInsertACHeadInfo",
+            "UpdateApi":"ACHeadInfo/PostACHeadInfo",
+            "DeleteApi":"ACHeadInfo/PostDeleteACHeadInfo"
+         }
+        ]
+    }

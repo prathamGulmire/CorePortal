@@ -1,0 +1,49 @@
+{
+    "data": [
+        
+          {
+          "dataField" : "ItemName",
+          "caption" : "Item name",
+          "width" :  "200",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+            "dataField" : "TaxRate",
+            "caption" : "Tax Rate",
+            "width" :  "80",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left" 
+          },
+          {
+            "dataField" : "OpeningQuantity",
+            "caption" : "Opening Qty.",
+            "width" :  "80",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left" 
+           },
+           {
+             "dataField" : "OpeningAmount",
+             "caption" : "Opening Amt.",
+             "width" :  "80",
+             "dataType": "string",
+             "fixed":"true",
+             "fixedPosition":"left" 
+            }
+        ],
+        "GetApi":["ACItemInfo/GetACItemInfoList"],
+        "ViewApi":"ACItemInfo/GetACItemInfoListByID",
+        "keyExpr":"ItemD",
+        "summaryConfig" : {
+            "totalItems": [
+             {
+                "column": "branch",
+                "summaryType": "count"
+             }
+            ]
+         }
+    }
+    

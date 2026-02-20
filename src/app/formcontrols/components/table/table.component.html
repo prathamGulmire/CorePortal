@@ -1,0 +1,40 @@
+<div class="table-responsive" *ngIf="MainTableColumnList.length">
+    <table class="table" id="myTable">
+        <thead>
+            <tr >
+                <th *ngIf="IndexShow">
+                    Index 
+                </th>
+                <th *ngFor="let column of MainTableColumnList">
+                    {{column.ColumnLabel}}
+                </th>
+                <th *ngIf="IsEdit">Edit</th>
+                <th *ngIf="IsDelete">Delete</th>
+            </tr>
+        </thead>
+        <tbody> 
+            <tr *ngFor="let data of MainTableData.Displayvalue let mainindex=index;" >
+                <td *ngIf="IndexShow"> 
+                    {{mainindex + 1}}
+                </td>
+                <td style="font-weight: bold;" *ngFor="let column of MainTableColumnList;">
+                    {{data[column.Value]}}
+                </td>
+                <td *ngIf="IsEdit">  
+                  <button class="btn btn-md btn-success m-t-n-xs mybtn" type="button" 
+                  data-toggle="tooltip" data-placement="bottom"  title="edit" 
+                  (click)="EditMainRecord(data,mainindex)">
+                    <i class="fa fa-pencil"></i>
+                  </button>
+                </td>
+                <td *ngIf="IsDelete"> 
+                  <button class="btn btn-md btn-danger m-t-n-xs"  type="button" 
+                  data-toggle="tooltip"  data-placement="bottom"  title="Delete" 
+                  (click)="DeleteMainRecord(MainTableData,mainindex)">
+                      <i class="fa fa-trash-o"></i>
+                  </button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+  </div>

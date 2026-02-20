@@ -1,0 +1,32 @@
+{
+    "data": [
+     
+      
+        {
+          "dataField" : "channel",
+          "caption" : "Channel",
+          "width" :  "700",
+          "dataType": "string",
+          "fixed":"false",
+          "fixedPosition":"left" 
+          },
+          {
+            "dataField" : "status",
+            "caption" : "Status",
+            "width" :  "500",
+            "dataType": "bit",
+            "allowFixing":"false" 
+          }
+    ],
+    "GetApi":"Channels/GetChannelsList",
+    "keyExpr":"companyID",
+    "summaryConfig" : {
+        "totalItems": [
+          {
+            "column": "ChannelID",
+            "summaryType": "count"
+         }
+        ]
+     }
+   
+  }

@@ -1,0 +1,41 @@
+{
+    "data": [
+        
+          {
+          "dataField" : "SectionName",
+          "caption" : "Section Name",
+          "width" :  "150",
+          "dataType": "string",
+          "fixed":"true",
+          "fixedPosition":"left" 
+          },
+          {
+            "dataField" : "BudgetName",
+            "caption" : "Budget Name",
+            "width" :  "100",
+            "dataType": "string",
+            "fixed":"true",
+            "fixedPosition":"left" 
+           },
+           {
+             "dataField" : "BudgetCode",
+             "caption" : "Budget Code",
+             "width" :  "80",
+             "dataType": "string",
+             "fixed":"true",
+             "fixedPosition":"left" 
+            }
+        ],
+        "GetApi":["ACBudgetInfo/GetACSectionBudgetInfoList"],
+        "ViewApi":"ACBudgetInfo/GetACSectionBudgetInfoListByID",
+        "keyExpr":"BudgetInfoID",
+        "summaryConfig" : {
+            "totalItems": [
+             {
+                "column": "branch",
+                "summaryType": "count"
+             }
+            ]
+         }
+    }
+    
