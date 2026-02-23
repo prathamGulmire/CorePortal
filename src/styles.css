@@ -88,5 +88,5 @@
 .app-drawer .dx-drawer-panel-content {
   width: 200px !important;
   background-color: white !important;
-  z-index: 1 !important;
+  /* z-index: 1 !important; */
 }

@@ -635,6 +635,7 @@ export class LoginComponent implements OnInit {
   }
 
   changelanguage(SelectedLanguage: string) {
+
     if (this.languageEnglish.length == 0) {
       this.languageEnglish = this.languageEnglishService.GetlanguageEnglishList();
 
@@ -992,7 +993,8 @@ export class LoginComponent implements OnInit {
                   }
                 });
 
-            }, (error) => {
+            }, 
+            (error) => {
 
               if (error && error.error && error.error.error_description) {
                 this.message = error.error.error_description;
